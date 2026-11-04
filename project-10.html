@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Reorder Point Automation Tool   Chibuike Dialaekwe</title>
+<title>Reorder Point Automation Tool | Chibuike Dialaekwe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -185,6 +185,12 @@ tr:hover td{background:rgba(0,229,255,.03);}
 footer{background:var(--bg2);border-top:1px solid var(--border);padding:24px;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1;}
 footer a{color:var(--cyan);text-decoration:none;}
 @media(max-width:768px){.charts-grid{grid-template-columns:1fr;}.psf-grid{grid-template-columns:1fr;}.kpi-grid{grid-template-columns:repeat(2,1fr);}.calc-grid{grid-template-columns:1fr 1fr;} nav .nav-right .nav-link{display:none;}}
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -192,7 +198,7 @@ footer a{color:var(--cyan);text-decoration:none;}
 <nav>
   <div class="nav-left">
     <div class="cd-avatar">CD</div>
-    <div><div class="nav-brand">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-brand">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </div>
   <div class="nav-right">
     <a href="index.html" class="nav-link">Projects</a>
@@ -201,15 +207,16 @@ footer a{color:var(--cyan);text-decoration:none;}
     <button class="theme-btn" id="themeToggle">☀️</button>
   </div>
 </nav>
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; <a href="index.html#projects">Projects</a> &rsaquo; Reorder Point Automation Tool</div>
 
 <!-- HERO -->
 <div class="hero fade-up">
-  <div class="hero-badge"><span class="badge-dot"></span>📦 ELIMINATES MANUAL REORDER TRACKING</div>
+  <div class="hero-badge"><span class="badge-dot"></span>📦 ELIMINATES MANUAL REORDER TRACKING ON SAMPLE DATA</div>
   <h1>Reorder Point<br /><span>Automation Tool</span></h1>
   <div class="hero-meta">
     <span class="tag tag-cat">📦 Inventory</span>
-    <span class="tag tag-tool">Excel</span>
+    <span class="tag tag-tool">Web tool</span>
   </div>
   <p class="hero-problem">Manual reorder point calculation leads to delayed purchase orders and frequent stockouts in fast moving product lines. Planners use static reorder points that don't adjust to changing demand or lead time variance   meaning a product that sold 50 units/day six months ago still has a reorder point built on that figure, even if it now sells 80.</p>
 </div>
@@ -400,9 +407,9 @@ footer a{color:var(--cyan);text-decoration:none;}
     <div class="advice-title">Dynamic Reorder Point Implementation   Key Recommendations</div>
     <ul class="advice-list">
       <li>Dynamic reorder points tied to rolling 13 week demand averages and current lead time actuals outperform static ROP settings by 35% on stockout frequency. Rebuild your reorder logic every quarter minimum   or automate the refresh entirely from your ERP data.</li>
-      <li>Never apply a single safety stock formula across your entire SKU portfolio. Tier your service levels by product value contribution: A class at 99%, B class at 97.5%, C class at 95%. This frees up 15 25% of working capital in safety stock while actually improving service levels on your most important products.</li>
+      <li>Never apply a single safety stock formula across your entire SKU portfolio. Tier your service levels by product value contribution: A class at 99%, B class at 97.5%, C class at 95%. This frees up 15 to 25% of working capital in safety stock while actually improving service levels on your most important products.</li>
       <li>The most dangerous phrase in inventory planning is "I'll check that later." Automate your reorder alerts and make them impossible to ignore. A daily push notification to buyers when a SKU breaches its ROP costs almost nothing to build but prevents the majority of stockout events before they occur.</li>
-      <li>Always validate your lead time assumptions against actual GR data, not contracted lead times. In most companies, actual lead time is 20 40% longer than what's in the system. Using contracted lead times for ROP calculations systematically under calculates safety stock and causes avoidable stockouts.</li>
+      <li>Always validate your lead time assumptions against actual GR data, not contracted lead times. In most companies, actual lead time is 20 to 40% longer than what's in the system. Using contracted lead times for ROP calculations systematically under calculates safety stock and causes avoidable stockouts.</li>
     </ul>
     <div class="takeaway">
       <div class="takeaway-label">// KEY TAKEAWAY</div>
@@ -417,7 +424,7 @@ footer a{color:var(--cyan);text-decoration:none;}
 </div>
 
 <footer>
-  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank">LinkedIn</a></span>
+  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank">LinkedIn</a></span>
 </footer>
 
 <script>

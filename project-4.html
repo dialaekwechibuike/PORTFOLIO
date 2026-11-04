@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Procurement Cost Analyzer | Chibuike Dialaekwe</title>
-<meta name="description" content="Excel & SQL procurement model surfacing supplier pricing trends, spend heatmaps, and automated cost-saving opportunity alerts across categories.">
+<meta name="description" content="Browser procurement tool surfacing supplier pricing trends, spend heatmaps, and automated cost saving opportunity alerts across categories.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -154,7 +154,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 <nav>
   <a class="nav-brand" href="index.html">
     <div class="nav-avatar">CD</div>
-    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </a>
   <ul class="nav-links">
     <li><a href="index.html#projects">Projects</a></li>
@@ -163,6 +163,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <li><button id="themeToggle" title="Toggle theme">☀️</button></li>
   </ul>
 </nav>
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb">
   <a href="index.html">Home</a><span>/</span>
   <a href="index.html#projects">Projects</a><span>/</span>
@@ -171,15 +172,14 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 
 <main>
   <div class="project-hero fade-up">
-    <div class="hero-badge">⏱ CUTS SPEND ANALYSIS TIME 60%</div>
+    <div class="hero-badge">⏱ CUTS SPEND ANALYSIS TIME 60% ON SAMPLE DATA</div>
     <h1 class="project-title">💰 Procurement<br><span>Cost Analyzer</span></h1>
     <div class="project-meta">
       <span class="meta-tag meta-cat">🛒 Procurement</span>
-      <span class="meta-tag meta-tool">Excel</span>
-      <span class="meta-tag meta-tool">SQL</span>
+      <span class="meta-tag meta-tool">Web tool</span>
       <span class="meta-tag meta-tool">Spend Analytics</span>
     </div>
-    <p class="project-summary">Excel based procurement model pulling from SQL aggregated PO data. Delivers supplier comparison tables, spend heatmaps by category, and automated cost saving alerts whenever a supplier's price exceeds the category average by more than 10%.</p>
+    <p class="project-summary">Browser procurement tool using sample PO data. Delivers supplier comparison tables, spend heatmaps by category, and automated cost saving alerts whenever a supplier's price exceeds the category average by more than 10%.</p>
   </div>
 
   <!-- KPIs -->
@@ -255,7 +255,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
       <div class="panel-header ph-red">▶ Problem</div>
       <ul>
         <li>Procurement teams lacked visibility into supplier pricing trends across categories   cost saving opportunities remained invisible in fragmented PO data spread across 3 systems.</li>
-        <li>Spend analysis previously took a senior buyer 2 3 days per quarter using manual Excel exports   now completed in under a day with automated SQL aggregation.</li>
+        <li>Spend analysis previously took a senior buyer 2 to 3 days per quarter using manual Excel exports   the tool shows how that work could take under a day.</li>
         <li>No benchmarking mechanism existed: buyers had no way to know if a price quoted by Supplier A was above or below what other suppliers charged for the same category.</li>
         <li>Spend was concentrated: top 3 suppliers accounted for 71% of total spend, yet no consolidation strategy or volume negotiation had been attempted in 18 months.</li>
       </ul>
@@ -263,10 +263,10 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="panel-card panel-solution">
       <div class="panel-header ph-cyan">▶ Solution</div>
       <ul>
-        <li>SQL pipeline queries PO header and line tables from ERP, calculates category average unit price per quarter, and flags any supplier line where actual price exceeds average by >10%.</li>
-        <li>Excel model consumes SQL output via Power Query refresh   one click updates all charts, heatmaps, and saving opportunity alerts for the full 12 month dataset.</li>
-        <li>Spend heatmap built in Excel conditional formatting shows monthly spend intensity by category   immediately revealing seasonal procurement patterns and spend concentration.</li>
-        <li>Saving opportunity alerts categorised by tier: High (>25% above average), Medium (10 25%), with estimated EUR saving if price aligned to category average.</li>
+        <li>The tool calculates category average unit price per quarter from sample PO data and flags any supplier line where actual price exceeds average by >10%.</li>
+        <li>Charts, heatmaps and saving opportunity alerts cover the full 12 month sample dataset.</li>
+        <li>Spend heatmap shows monthly spend intensity by category   immediately revealing seasonal procurement patterns and spend concentration.</li>
+        <li>Saving opportunity alerts categorised by tier: High (>25% above average), Medium (10 to 25%), with estimated EUR saving if price aligned to category average.</li>
       </ul>
     </div>
     <div class="panel-card panel-findings">
@@ -334,14 +334,14 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="advice-card">
       <div class="advice-title">💡 Practical Recommendations</div>
       <ul>
-        <li>Centralise all PO data into a single SQL table before attempting spend analytics. Even a simple union of ERP exports into one table   cleaned and deduplicated   gives you more spend visibility than most companies have ever had. The analysis itself is straightforward once the data is unified.</li>
-        <li>Basic price benchmarking across suppliers in the same category typically surfaces 8 15% in addressable savings within the first quarter. You don't need an external benchmarking tool   your own historical PO data is the benchmark. Calculate category average unit price and compare every active supplier to it.</li>
+        <li>Centralise all PO data into a single table before attempting spend analytics. Even a simple union of ERP exports into one table   cleaned and deduplicated   gives you more spend visibility than most companies have ever had. The analysis itself is straightforward once the data is unified.</li>
+        <li>Basic price benchmarking across suppliers in the same category typically surfaces 8 to 15% in addressable savings within the first quarter. You don't need an external benchmarking tool   your own historical PO data is the benchmark. Calculate category average unit price and compare every active supplier to it.</li>
         <li>Target the highest variance categories first, not the highest spend ones. A 20% price reduction in a €200k category beats a 2% reduction in a €1M category. Identify where your price spread is widest and that is where your negotiation effort delivers the most return per hour spent.</li>
-        <li>Run the spend analysis quarterly, not annually. Supplier pricing drift is subtle   a 3% quarter on quarter increase goes unnoticed but compounds to 12% by year end. Automated SQL refresh means the quarterly run costs a buyer 30 minutes rather than 2 days.</li>
+        <li>Run the spend analysis quarterly, not annually. Supplier pricing drift is subtle   a 3% quarter on quarter increase goes unnoticed but compounds to 12% by year end.</li>
       </ul>
       <div class="key-takeaway">
         <span class="kt-label">⚡ Key Takeaway</span>
-        <p class="kt-text">Procurement savings are not found in negotiation rooms   they are found in data. Companies that build even a basic spend visibility tool consistently find 7 12% of addressable savings sitting in plain sight in their own PO history. The constraint is never the negotiating skill; it is always the lack of data to support the conversation.</p>
+        <p class="kt-text">Procurement savings are not found in negotiation rooms   they are found in data. Companies that build even a basic spend visibility tool consistently find 7 to 12% of addressable savings sitting in plain sight in their own PO history. The constraint is never the negotiating skill; it is always the lack of data to support the conversation.</p>
       </div>
     </div>
   </div>
@@ -403,7 +403,7 @@ function makeChart(id,type,labels,datasets,extra={}){
 const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const categories=['Raw Materials','Logistics','MRO','Packaging','Services','IT/Software'];
 const catColors=()=>[re(),cy(),am(),gr(),'#8b5cf6','#64748b'];
-const suppliers=['Kovač Chemicals','TransEurope GmbH','MRO Direct','PackPro AG','TechServ GmbH','Böhler Industrial','FastLog Berlin','Chemex Europe','ProPack Solutions','ServiceCore'];
+const suppliers=['Kovač Chemicals','TransEurope GmbH','MRO Direct','PackPro AG','TechServ GmbH','Bergland Industrial','FastLog Berlin','Chemex Europe','ProPack Solutions','ServiceCore'];
 
 // Spend by category
 const catSpend=[820000,540000,390000,260000,480000,350000];
@@ -413,7 +413,7 @@ const supplierSpend=[610000,430000,380000,295000,240000,185000];
 
 // Price variance %
 const varianceData=[22,-5,31,-8,17,-12,26,-3,14,-18];
-const varianceLabels=['Kovač Chem','TransEurope','MRO Direct','PackPro','TechServ','Böhler Ind.','FastLog','Chemex','ProPack','ServiceCore'];
+const varianceLabels=['Kovač Chem','TransEurope','MRO Direct','PackPro','TechServ','Bergland Ind.','FastLog','Chemex','ProPack','ServiceCore'];
 
 // Monthly spend trend
 const monthlySpend=months.map((_,i)=>Math.round(210000+Math.sin(i/3)*30000+i*4000+Math.random()*15000));

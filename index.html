@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chibuike Dialaekwe   Supply Chain Analytics Portfolio</title>
-<meta name="description" content="Supply Chain Analytics Portfolio — 21 live functional projects covering logistics, inventory, procurement, and forecasting. Based in Berlin, Germany.">
+<title>Chibuike Dialaekwe | Junior AI and Workflow Automation | Software Integration</title>
+<meta name="description" content="Chibuike Dialaekwe. Junior AI and Workflow Automation | Software Integration. AI Automation Intern in Köln, Germany. n8n workflows, AI agents and LLM evaluation. Looking for junior AI automation roles.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -1373,6 +1373,26 @@ footer {
 
 
 
+
+/* Automation repositioning */
+.tool-pill {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  color: var(--text);
+  opacity: 0.7;
+}
+.case-studies-grid.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case-studies-grid.three-col { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  .case-studies-grid.three-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .case-studies-grid.two-col,
+  .case-studies-grid.three-col { grid-template-columns: minmax(0, 1fr); }
+}
+.work-meta { margin-top: 10px; }
+.hero .hero-differentiator { margin: 8px auto 28px; max-width: 620px; }
 </style>
 </head>
 <body>
@@ -1395,13 +1415,12 @@ footer {
     <div class="nav-avatar">CD</div>
     <div>
       <div class="nav-name">Chibuike Dialaekwe</div>
-      <div class="nav-tag">// supply chain</div>
+      <div class="nav-tag">// ai automation</div>
     </div>
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="#projects" id="nav-projects">Projects</a></li>
     <li><a href="#about" id="nav-about">About</a></li>
-      <li><a href="#testimonials">Testimonials</a></li>
     <li><a href="#contact" id="nav-contact">Contact</a></li>
     <li><button id="themeToggle" title="Toggle theme">☀️</button></li>
   </ul>
@@ -1431,31 +1450,31 @@ footer {
       <span id="typingText"></span><span class="typing-cursor"></span>
     </p>
     <p class="hero-differentiator">
-      MSc in European Business Management   Based in Berlin  <br>
-      <span>21 automation projects</span> demonstrating how to turn messy supply chain data into decisions that move KPIs.
+      AI Automation Intern | Erste Hausverwaltung GmbH, Köln<br>
+      I build <span>AI agents and n8n workflows</span> that take repetitive work off people's desks.
     </p>
     <div class="hero-buttons">
-      <a href="#projects" class="btn-primary">View Projects →</a>
+      <a href="#self-initiated" class="btn-primary">See My Projects →</a>
       <a href="#about" class="btn-ghost">About Me</a>
       <a href="#contact" class="btn-ghost">Contact</a>
       <a href="https://github.com/dialaekwechibuike" target="_blank" rel="noopener" class="btn-ghost">GitHub ↗</a>
     </div>
     <div class="hero-stats">
       <div class="stat-item">
-        <span class="stat-number">21</span>
+        <span class="stat-number">20</span>
         <span class="stat-label">Live Projects</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number">4</span>
-        <span class="stat-label">SC Domains</span>
+        <span class="stat-number" style="font-size: 1.05rem; padding: 3px 0;">07/2026</span>
+        <span class="stat-label">Intern Since</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number">MA</span>
-        <span class="stat-label">European Mgmt</span>
+        <span class="stat-number">M.A.</span>
+        <span class="stat-label">European Business Mgmt</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number" style="font-size: 1.05rem; padding: 3px 0;">Intermediate</span>
-        <span class="stat-label">German Level</span>
+        <span class="stat-number">B2</span>
+        <span class="stat-label">German</span>
       </div>
       <div class="stat-item">
         <span class="stat-number">Native</span>
@@ -1629,51 +1648,100 @@ footer {
 <section class="ns-hero-container">
   <div class="ns-hero-top">
     <div class="ns-hero-text">
-      <h2>Powering Data Driven Supply Chains</h2>
-      <p>Building robust, scalable analytics and automation solutions that reduce costs, improve visibility, and streamline your operations.</p>
+      <h2>Workflows I Build Myself</h2>
+      <p>My n8n Nebenkostenassistent reads Google Sheets, creates one PDF per tenant, emails it and logs every send. It is my own hands on work, and you can see the workflow here.</p>
       <div class="ns-hero-buttons">
-        <a href="#projects" class="btn-primary" style="border-radius: 100px; padding: 14px 32px;">Explore Projects <span style="margin-left:8px;">→</span></a>
+        <a href="#self-initiated" class="btn-primary" style="border-radius: 100px; padding: 14px 32px;">See My Projects <span style="margin-left:8px;">→</span></a>
         <a href="#contact" class="btn-ghost" style="border-radius: 100px; border:none; padding: 14px 32px; background: rgba(255,255,255,0.05); border: 1px solid var(--border2);">Get in Touch</a>
       </div>
     </div>
-    <div class="ns-hero-video-wrapper">
-      <img class="hero-motion-image" src="supply_chain_hero.png" alt="Modern AI Supply Chain Warehouse" loading="lazy" />
+    <div class="ns-hero-video-wrapper" style="height: auto; aspect-ratio: 1999 / 1071; align-self: center;">
+      <img class="hero-motion-image" src="n8n_workflow.png" alt="n8n canvas of my Nebenkostenassistent workflow" loading="lazy" style="object-fit: contain; background: #1a1a1a; opacity: 1; animation: none;" />
     </div>
   </div>
 
   <div class="ns-slider-section">
-    <div class="ns-slider-title">Built with industry leading tools</div>
+    <div class="ns-slider-title">Tools I work with</div>
     <div class="ns-slider-container">
       <div class="ns-slider-track">
         <!-- Original set -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" alt="Pandas" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="Docker" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" alt="GitHub" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Golang" />
+        <span class="tool-pill">Claude</span>
+        <span class="tool-pill">Claude Code</span>
+        <span class="tool-pill">Codex</span>
+        <span class="tool-pill">n8n</span>
+        <span class="tool-pill">Zapier</span>
+        <span class="tool-pill">MCP</span>
+        <span class="tool-pill">Python</span>
+        <span class="tool-pill">JavaScript</span>
+        <span class="tool-pill">REST APIs</span>
+        <span class="tool-pill">Webhooks</span>
+        <span class="tool-pill">monday.com</span>
+        <span class="tool-pill">Twilio</span>
+        <span class="tool-pill">AWS SQS</span>
+        <span class="tool-pill">AWS Textract</span>
+        <span class="tool-pill">GitHub</span>
+        <span class="tool-pill">Google Workspace</span>
         <!-- Duplicate set for infinite scroll effect (50% translation) -->
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" alt="Pandas" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="Docker" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" alt="GitHub" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Golang" />
+        <span class="tool-pill">Claude</span>
+        <span class="tool-pill">Claude Code</span>
+        <span class="tool-pill">Codex</span>
+        <span class="tool-pill">n8n</span>
+        <span class="tool-pill">Zapier</span>
+        <span class="tool-pill">MCP</span>
+        <span class="tool-pill">Python</span>
+        <span class="tool-pill">JavaScript</span>
+        <span class="tool-pill">REST APIs</span>
+        <span class="tool-pill">Webhooks</span>
+        <span class="tool-pill">monday.com</span>
+        <span class="tool-pill">Twilio</span>
+        <span class="tool-pill">AWS SQS</span>
+        <span class="tool-pill">AWS Textract</span>
+        <span class="tool-pill">GitHub</span>
+        <span class="tool-pill">Google Workspace</span>
       </div>
     </div>
   </div>
 </section>
 <!-- ═══════ END NEW FEATURE ═══════ -->
 
+<!-- ═══════ SELF INITIATED ═══════ -->
+<div class="case-studies-section" id="self-initiated">
+  <div class="case-studies-inner">
+    <span class="section-eyebrow fade-up">// my own projects</span>
+    <h2 class="section-title fade-up">Self Initiated Projects</h2>
+    <p class="section-sub fade-up work-meta">Since 07/2025. The n8n workflows are my own hands on work. The web tools are built with Claude Code and Codex.</p>
+    <div class="case-studies-grid two-col">
+      <a class="case-card fade-up" href="project-21.html">
+        <div class="case-emoji">🏢</div>
+        <div class="case-title">n8n Nebenkostenassistent</div>
+        <p class="case-desc">Reads Google Sheets, creates one PDF per tenant, emails it and logs every send.</p>
+        <span class="case-link">Open Project →</span>
+      </a>
+      <div class="case-card fade-up">
+        <div class="case-emoji">🏠</div>
+        <div class="case-title">n8n Housing Search Pipeline</div>
+        <p class="case-desc">Uses ScraperAPI, Python and JavaScript code nodes, and AI ranking.</p>
+      </div>
+      <a class="case-card fade-up" href="project-20.html">
+        <div class="case-emoji">🤖</div>
+        <div class="case-title">AI Replenishment Copilot</div>
+        <p class="case-desc">XGBoost forecast plus an AI agent. Cut a simulated planning task from 4 hours to 45 minutes.</p>
+        <span class="case-link">Open Project →</span>
+      </a>
+      <div class="case-card fade-up">
+        <div class="case-emoji">🧪</div>
+        <div class="case-title">Python Evaluation Script</div>
+        <p class="case-desc">Evaluates Claude API classifiers with LangSmith test datasets.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- ═══════ PROJECTS ═══════ -->
 <section id="projects">
-  <span class="section-eyebrow fade-up">// featured projects</span>
-  <h2 class="section-title fade-up">Live Analytics Portfolio</h2>
-  <p class="section-sub fade-up">21 functional supply chain tools   real datasets, AI forecasting, interactive dashboards and raw data downloads.</p>
+  <span class="section-eyebrow fade-up">// everything live</span>
+  <h2 class="section-title fade-up">Live Projects</h2>
+  <p class="section-sub fade-up">20 live projects you can open in the browser. The web tools were built with Claude Code and Codex: I set the problem and the AI wrote the code. The n8n workflows are my own hands on work. Most of the tools tackle logistics and inventory problems, which I know from my warehouse work.</p>
   <p class="section-note fade-up">Data and scenarios use public datasets or altered figures for demonstration. All tools are fully functional.</p>
 
   <!-- FILTER BAR -->
@@ -1687,20 +1755,17 @@ footer {
     </div>
     <div class="chips-row">
       <span class="chip-label">Category:</span>
-      <button class="chip active" data-filter="category" data-value="all" onclick="filterCategory(this)">All (21)</button>
+      <button class="chip active" data-filter="category" data-value="all" onclick="filterCategory(this)">All (20)</button>
+      <button class="chip" data-filter="category" data-value="automation" onclick="filterCategory(this)">🤖 Automation (2)</button>
       <button class="chip" data-filter="category" data-value="logistics" onclick="filterCategory(this)">🚚 Logistics (5)</button>
       <button class="chip" data-filter="category" data-value="inventory" onclick="filterCategory(this)">📦 Inventory (5)</button>
-      <button class="chip" data-filter="category" data-value="procurement" onclick="filterCategory(this)">🛒 Procurement (6)</button>
-      <button class="chip" data-filter="category" data-value="forecasting" onclick="filterCategory(this)">📊 Forecasting (5)</button>
+      <button class="chip" data-filter="category" data-value="procurement" onclick="filterCategory(this)">🛒 Procurement (4)</button>
+      <button class="chip" data-filter="category" data-value="forecasting" onclick="filterCategory(this)">📊 Forecasting (4)</button>
     </div>
     <div class="chips-row">
       <span class="chip-label">Tool:</span>
       <button class="chip active" data-filter="tool" data-value="all" onclick="filterTool(this)">All</button>
-      <button class="chip" data-filter="tool" data-value="power bi" onclick="filterTool(this)">Power BI</button>
-      <button class="chip" data-filter="tool" data-value="python" onclick="filterTool(this)">Python</button>
-      <button class="chip" data-filter="tool" data-value="excel" onclick="filterTool(this)">Excel</button>
-      <button class="chip" data-filter="tool" data-value="sql" onclick="filterTool(this)">SQL</button>
-      <button class="chip" data-filter="tool" data-value="ai" onclick="filterTool(this)">🤖 AI/Automation</button>
+      <button class="chip" data-filter="tool" data-value="web" onclick="filterTool(this)">Web tool</button>
       <button class="chip" data-filter="tool" data-value="n8n" onclick="filterTool(this)">n8n</button>
     </div>
   </div>
@@ -1712,8 +1777,72 @@ footer {
   <!-- PROJECTS GRID -->
   <div id="projectsGrid">
 
+    <!-- PROJECT 21 -->
+    <div class="project-card fade-up" data-category="automation" data-tools="n8n" data-title="n8n nebenkostenassistent tenant service charge" data-text="service charge statements tenant split heating water waste pdfshift api gmail schedule trigger google sheets 4.5 hours to 15 seconds">
+      <div class="card-chart-area">
+        <canvas id="chart21"></canvas>
+        <span class="card-badge badge-cyan">🏢 N8N WORKFLOW</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-category">🤖 Automation</span>
+          <span class="tag tag-tool">n8n</span>
+        </div>
+        <div class="card-title">🏢 n8n Nebenkostenassistent</div>
+        <span class="card-problem-label">▶ PROBLEM</span>
+        <p class="card-problem">Property managers spend hours auditing utility bills, calculating proportional tenant splits based on area or headcounts, compiling statements, and emailing them manually.</p>
+        <span class="card-solution-label">▶ SOLUTION</span>
+        <p class="card-solution">n8n workflow triggered monthly. It reads data from Google Sheets, loops through tenants, drafts HTML statements, calls the PDFShift API to generate PDFs, emails them via Gmail, and logs every send.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">One PDF per tenant, emailed and logged</p></div>
+        <div class="card-cta"><a href="project-21.html">Open Live Project →</a></div>
+      </div>
+    </div>
+
+    <!-- PROJECT 20 -->
+    <div class="project-card fade-up" data-category="automation" data-tools="ai web" data-title="ai replenishment copilot xgboost" data-text="demand planners 70 percent routine replenishment decisions ai automation live inventory dynamic reorder points short term forecast purchase recommendation 4 hours 45 minutes">
+      <div class="card-chart-area">
+        <canvas id="chart20"></canvas>
+        <span class="card-badge badge-green">🤖 XGBOOST PLUS AI AGENT</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-category">🤖 Automation</span>
+          <span class="tag tag-tool">AI</span>
+          <span class="tag tag-tool">Web tool</span>
+        </div>
+        <div class="card-title">🤖 AI Replenishment Copilot</div>
+        <span class="card-problem-label">▶ PROBLEM</span>
+        <p class="card-problem">Demand planners spend 70% of their time on routine replenishment decisions   reviewing stock levels and creating POs   instead of strategic planning.</p>
+        <span class="card-solution-label">▶ SOLUTION</span>
+        <p class="card-solution">XGBoost forecast plus an AI agent that turns inventory levels into ranked purchase recommendations.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">Cut a simulated planning task from 4 hours to 45 minutes</p></div>
+        <div class="card-cta"><a href="project-20.html">Open Live Project →</a></div>
+      </div>
+    </div>
+
+    <!-- PROJECT 14 -->
+    <div class="project-card fade-up" data-category="forecasting" data-tools="web" data-title="demand sensing dashboard" data-text="monthly forecasting misses sudden demand signals pos point of sale weather google trends anomaly detection 2 standard deviations rolling baseline">
+      <div class="card-chart-area">
+        <canvas id="chart14"></canvas>
+        <span class="card-badge badge-red">📡 DETECTS DEMAND SHIFTS 3 WEEKS EARLY ON SAMPLE DATA</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-category">📊 Forecasting</span>
+          <span class="tag tag-tool">Web tool</span>
+        </div>
+        <div class="card-title">📡 Demand Sensing Dashboard</div>
+        <span class="card-problem-label">▶ PROBLEM</span>
+        <p class="card-problem">Traditional monthly forecasting misses sudden demand signals from market events, competitor promotions, or weather patterns.</p>
+        <span class="card-solution-label">▶ SOLUTION</span>
+        <p class="card-solution">Browser demo comparing a statistical forecast with a demand sensing forecast, with anomaly alerts on sample data.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">detects demand shifts 3 weeks early   38% MAPE improvement over statistical baseline on sample data</p></div>
+        <div class="card-cta"><a href="project-14.html">Open Live Project →</a></div>
+      </div>
+    </div>
+
     <!-- PROJECT 1 -->
-    <div class="project-card fade-up" data-category="logistics" data-tools="ai power bi" data-title="logirisk supply chain risk monitor" data-text="port congestion transit delays reactive disruptions early warning ai-powered dashboard sop extraction risk scoring 48-72 hours">
+    <div class="project-card fade-up" data-category="logistics" data-tools="web" data-title="logirisk supply chain risk monitor" data-text="port congestion transit delays reactive disruptions early warning dashboard sop extraction risk scoring 48-72 hours">
       <div class="card-chart-area">
         <canvas id="chart1"></canvas>
         <span class="card-badge badge-green">⚡ LIVE TOOL</span>
@@ -1721,43 +1850,20 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🚚 Logistics</span>
-          <span class="tag tag-tool">AI</span>
-          <span class="tag tag-tool">Power BI</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">🔴 LogiRisk   Supply Chain Risk Monitor</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Port congestion and transit delays cause reactive, costly disruptions with no early warning system. Companies only discover delays after goods are already stuck.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">AI powered dashboard scoring each shipment lane by risk level, flagging emerging risks 48 72 hours before they escalate.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">48 72h early risk detection   Supports proactive rerouting across multiple shipment lanes</p></div>
+        <p class="card-solution">Browser dashboard scoring each shipment lane by risk level, flagging emerging risks 48 to 72 hours before they escalate.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">48 to 72 hours early risk detection   Supports proactive rerouting across multiple shipment lanes</p></div>
         <div class="card-cta"><a href="project-1.html">Open Live Project →</a></div>
       </div>
     </div>
 
-    <!-- PROJECT 2 -->
-    <div class="project-card fade-up" data-category="inventory" data-tools="power bi excel" data-title="inventory optimization engine" data-text="stockouts overstock volatile demand manual replenishment abc xyz segmentation safety stock reorder point 500 skus">
-      <div class="card-chart-area">
-        <canvas id="chart2"></canvas>
-        <span class="card-badge badge-red">⚡ REDUCES STOCKOUT RISK 40%</span>
-      </div>
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="tag tag-category">📦 Inventory</span>
-          <span class="tag tag-tool">Power BI</span>
-          <span class="tag tag-tool">Excel</span>
-        </div>
-        <div class="card-title">📦 Inventory Optimization Engine</div>
-        <span class="card-problem-label">▶ PROBLEM</span>
-        <p class="card-problem">Retailers face costly stockouts and overstock due to volatile demand and manual replenishment. No ABC/XYZ segmentation   all SKUs treated equally.</p>
-        <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Power BI dashboard with automated replenishment alerts driven by ABC/XYZ analysis and safety stock calculation across 500+ SKUs.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">up to 40% reduction in stockout events (on sample data)   Handles safety stock sizing for 500+ SKUs</p></div>
-        <div class="card-cta"><a href="project-2.html">Open Live Project →</a></div>
-      </div>
-    </div>
-
     <!-- PROJECT 3 -->
-    <div class="project-card fade-up" data-category="forecasting" data-tools="python ai" data-title="demand forecast seasonal planner" data-text="seasonal demand spikes underplanned lost sales overstock sarima 12 month confidence intervals base optimistic pessimistic">
+    <div class="project-card fade-up" data-category="forecasting" data-tools="web" data-title="demand forecast seasonal planner" data-text="seasonal demand spikes underplanned lost sales overstock sarima 12 month confidence intervals base optimistic pessimistic">
       <div class="card-chart-area">
         <canvas id="chart3"></canvas>
         <span class="card-badge badge-cyan">📅 12 MONTH FORWARD VISIBILITY</span>
@@ -1765,64 +1871,104 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">📊 Forecasting</span>
-          <span class="tag tag-tool">Python</span>
-          <span class="tag tag-tool">AI</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">📈 Demand Forecast   Seasonal Planner</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Seasonal demand spikes are consistently underplanned, leading to lost sales in peak months and overstock in off peak months. Finance and supply chain use different numbers.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Python SARIMA model delivering 12 month demand estimates with confidence intervals and a scenario toggle.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">SARIMA model with 22% MAPE improvement on sample data   12 month forward planning across simulated product categories</p></div>
+        <p class="card-solution">Browser demo of a seasonal demand forecast with 12 month estimates, confidence intervals and a scenario toggle.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">22% MAPE improvement on sample data   12 month forward planning across simulated product categories</p></div>
         <div class="card-cta"><a href="project-3.html">Open Live Project →</a></div>
       </div>
     </div>
 
+    <!-- PROJECT 10 -->
+    <div class="project-card fade-up" data-category="inventory" data-tools="web" data-title="reorder point automation tool" data-text="manual reorder point delayed purchase orders stockouts dynamic formulas safety stock z scores service level colour coded">
+      <div class="card-chart-area">
+        <canvas id="chart10"></canvas>
+        <span class="card-badge badge-green">✅ ELIMINATES MANUAL REORDER TRACKING ON SAMPLE DATA</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-category">📦 Inventory</span>
+          <span class="tag tag-tool">Web tool</span>
+        </div>
+        <div class="card-title">🔄 Reorder Point Automation Tool</div>
+        <span class="card-problem-label">▶ PROBLEM</span>
+        <p class="card-problem">Manual reorder point calculation leads to delayed purchase orders and frequent stockouts. Static reorder points don't adjust to changing demand or lead time.</p>
+        <span class="card-solution-label">▶ SOLUTION</span>
+        <p class="card-solution">Browser tool with dynamic reorder point formulas, colour coded alert list, and draft PO generation using Z score safety stock logic.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">full elimination of manual reorder tracking   100% automated reorder triggers for 200+ SKUs</p></div>
+        <div class="card-cta"><a href="project-10.html">Open Live Project →</a></div>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="project-card fade-up" data-category="inventory" data-tools="web" data-title="inventory optimization engine" data-text="stockouts overstock volatile demand manual replenishment abc xyz segmentation safety stock reorder point 500 skus">
+      <div class="card-chart-area">
+        <canvas id="chart2"></canvas>
+        <span class="card-badge badge-red">⚡ REDUCES STOCKOUT RISK 40% ON SAMPLE DATA</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-category">📦 Inventory</span>
+          <span class="tag tag-tool">Web tool</span>
+        </div>
+        <div class="card-title">📦 Inventory Optimization Engine</div>
+        <span class="card-problem-label">▶ PROBLEM</span>
+        <p class="card-problem">Retailers face costly stockouts and overstock due to volatile demand and manual replenishment. No ABC/XYZ segmentation   all SKUs treated equally.</p>
+        <span class="card-solution-label">▶ SOLUTION</span>
+        <p class="card-solution">Browser dashboard with replenishment alerts driven by ABC/XYZ analysis and safety stock calculation across 500+ sample SKUs.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">up to 40% reduction in stockout events (on sample data)   Handles safety stock sizing for 500+ SKUs</p></div>
+        <div class="card-cta"><a href="project-2.html">Open Live Project →</a></div>
+      </div>
+    </div>
+
     <!-- PROJECT 4 -->
-    <div class="project-card fade-up" data-category="procurement" data-tools="excel sql" data-title="procurement cost analyzer" data-text="supplier pricing trends spend fragmented po systems spend heatmaps cost saving opportunities category average">
+    <div class="project-card fade-up" data-category="procurement" data-tools="web" data-title="procurement cost analyzer" data-text="supplier pricing trends spend fragmented po systems spend heatmaps cost saving opportunities category average">
       <div class="card-chart-area">
         <canvas id="chart4"></canvas>
-        <span class="card-badge badge-amber">⏱ CUTS SPEND ANALYSIS TIME 60%</span>
+        <span class="card-badge badge-amber">⏱ CUTS SPEND ANALYSIS TIME 60% ON SAMPLE DATA</span>
       </div>
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🛒 Procurement</span>
-          <span class="tag tag-tool">Excel</span>
-          <span class="tag tag-tool">SQL</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">💰 Procurement Cost Analyzer</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Procurement teams lack visibility into supplier pricing trends, leaving cost saving opportunities unidentified. Spend data is fragmented across multiple systems.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Excel model with SQL aggregated PO data, supplier comparison tables, and automated alerts when prices exceed category average by &gt;10%.</p>
+        <p class="card-solution">Browser tool with sample PO data, supplier comparison tables, and alerts when prices exceed category average by &gt;10%.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">spend analysis turnaround from 3 days to 2 hours   Surfaces savings opportunities (~€0.8M on sample data)</p></div>
         <div class="card-cta"><a href="project-4.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 5 -->
-    <div class="project-card fade-up" data-category="logistics" data-tools="python" data-title="last mile delivery optimizer" data-text="last mile 53 percent logistics cost manual route planning suboptimal routes fuel berlin district nearest neighbour 5 vans 50 stops">
+    <div class="project-card fade-up" data-category="logistics" data-tools="web" data-title="last mile delivery optimizer" data-text="last mile 53 percent logistics cost manual route planning suboptimal routes fuel berlin district nearest neighbour 5 vans 50 stops">
       <div class="card-chart-area">
         <canvas id="chart5"></canvas>
-        <span class="card-badge badge-green">🚐 REDUCES DELIVERY COST 18%</span>
+        <span class="card-badge badge-green">🚐 REDUCES DELIVERY COST 18% ON SAMPLE DATA</span>
       </div>
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🚚 Logistics</span>
-          <span class="tag tag-tool">Python</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">🚐 Last Mile Delivery Optimizer</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Last mile delivery accounts for 53% of logistics costs, yet route planning is done manually. Drivers take suboptimal routes, causing excess fuel consumption and missed windows.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Python routing optimizer using Berlin district geodata. Calculates optimal delivery sequences for 5 vans across 50 daily stops.</p>
+        <p class="card-solution">Browser routing demo using Berlin district geodata. Calculates optimal delivery sequences for 5 vans across 50 daily stops.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">18% delivery cost reduction on demo data   Route consolidation potential across 5 city zones</p></div>
         <div class="card-cta"><a href="project-5.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 6 -->
-    <div class="project-card fade-up" data-category="procurement" data-tools="power bi" data-title="supplier risk scorecard" data-text="supplier reliability delays quality failures reactive firefighting 30 suppliers 5 dimensions on time delivery lead time defect rate financial stability">
+    <div class="project-card fade-up" data-category="procurement" data-tools="web" data-title="supplier risk scorecard" data-text="supplier reliability delays quality failures reactive firefighting 30 suppliers 5 dimensions on time delivery lead time defect rate financial stability">
       <div class="card-chart-area">
         <canvas id="chart6"></canvas>
         <span class="card-badge badge-red">🔴 FLAGS HIGH RISK SUPPLIERS EARLY</span>
@@ -1830,20 +1976,20 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🛒 Procurement</span>
-          <span class="tag tag-tool">Power BI</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">⚠️ Supplier Risk Scorecard</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Companies discover supplier issues only after delays occur. No standardised scoring framework exists for proactive risk management.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Power BI scorecard rating 30 suppliers across 5 dimensions with composite risk scores and automatic alerts below threshold.</p>
+        <p class="card-solution">Browser scorecard rating 30 sample suppliers across 5 dimensions with composite risk scores and alerts below threshold.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">early risk warnings for ~12% of a supplier base before disruptions escalate</p></div>
         <div class="card-cta"><a href="project-6.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 7 -->
-    <div class="project-card fade-up" data-category="inventory" data-tools="power bi sql" data-title="warehouse kpi dashboard" data-text="warehouse manager unified view pick rates order accuracy capacity utilization throughput shifts wms sql 12 kpis">
+    <div class="project-card fade-up" data-category="inventory" data-tools="web" data-title="warehouse kpi dashboard" data-text="warehouse manager unified view pick rates order accuracy capacity utilization throughput shifts wms 12 kpis">
       <div class="card-chart-area">
         <canvas id="chart7"></canvas>
         <span class="card-badge badge-cyan">📡 REAL TIME OPS VISIBILITY</span>
@@ -1851,21 +1997,20 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">📦 Inventory</span>
-          <span class="tag tag-tool">Power BI</span>
-          <span class="tag tag-tool">SQL</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">🏭 Warehouse KPI Dashboard</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Warehouse managers lack a unified view of pick rates, accuracy, and throughput across shifts. Data requires manual Excel manipulation to report.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Live Power BI dashboard tracking 12 warehouse KPIs with shift level drill down and automated daily PDF reporting.</p>
+        <p class="card-solution">Browser dashboard showing 12 warehouse KPIs with shift level filters on sample data.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">daily real time OTIF tracking   Pick accuracy improvements from 94% to 97.3% modeled on sample data</p></div>
         <div class="card-cta"><a href="project-7.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 8 -->
-    <div class="project-card fade-up" data-category="forecasting" data-tools="excel" data-title="sop planning simulator" data-text="sales operations planning disconnected spreadsheets commercial supply chain misalignment production capacity inventory positions demand supply gap">
+    <div class="project-card fade-up" data-category="forecasting" data-tools="web" data-title="sop planning simulator" data-text="sales operations planning disconnected spreadsheets commercial supply chain misalignment production capacity inventory positions demand supply gap">
       <div class="card-chart-area">
         <canvas id="chart8"></canvas>
         <span class="card-badge badge-green">📋 ALIGNS SUPPLY TO DEMAND PLAN</span>
@@ -1873,84 +2018,62 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">📊 Forecasting</span>
-          <span class="tag tag-tool">Excel</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
-        <div class="card-title">📋 S&OP; Planning Simulator</div>
+        <div class="card-title">📋 S&amp;OP Planning Simulator</div>
         <span class="card-problem-label">▶ PROBLEM</span>
-        <p class="card-problem">S&OP; is done in disconnected spreadsheets, causing misalignment between forecasts and production capacity. No shared data model exists.</p>
+        <p class="card-problem">S&amp;OP is done in disconnected spreadsheets, causing misalignment between forecasts and production capacity. No shared data model exists.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Interactive Excel S&OP; simulator reconciling demand forecasts with production capacity constraints and inventory positions.</p>
+        <p class="card-solution">Interactive browser S&amp;OP simulator reconciling demand forecasts with production capacity constraints and inventory positions.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">up to 30% improvement in supply demand alignment   Consensus planning structure across product families</p></div>
         <div class="card-cta"><a href="project-8.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 9 -->
-    <div class="project-card fade-up" data-category="logistics" data-tools="sql python" data-title="freight spend intelligence" data-text="freight costs fragmented carriers invoices total cost shipment benchmark lane level sql pipeline 8 carriers overcharge">
+    <div class="project-card fade-up" data-category="logistics" data-tools="web" data-title="freight spend intelligence" data-text="freight costs fragmented carriers invoices total cost shipment benchmark lane level pipeline 8 carriers overcharge">
       <div class="card-chart-area">
         <canvas id="chart9"></canvas>
-        <span class="card-badge badge-amber">💸 UNCOVERS HIDDEN FREIGHT COSTS</span>
+        <span class="card-badge badge-amber">💸 UNCOVERS HIDDEN FREIGHT COSTS ON SAMPLE DATA</span>
       </div>
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🚚 Logistics</span>
-          <span class="tag tag-tool">SQL</span>
-          <span class="tag tag-tool">Python</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">✈️ Freight Spend Intelligence</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Freight costs are fragmented across multiple carriers and invoice systems, making total cost of shipment nearly impossible to benchmark.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">SQL pipeline aggregating invoices from 8 carriers. Python benchmarks each lane and flags where cost exceeds benchmark by &gt;15%.</p>
+        <p class="card-solution">Browser tool comparing freight invoices from 8 sample carriers, benchmarking each lane and flagging cost more than 15% above benchmark.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">surfaces hidden freight cost (~€180K on sample data)   Detects carrier overpayment patterns across multiple lanes</p></div>
         <div class="card-cta"><a href="project-9.html">Open Live Project →</a></div>
       </div>
     </div>
 
-    <!-- PROJECT 10 -->
-    <div class="project-card fade-up" data-category="inventory" data-tools="excel" data-title="reorder point automation tool" data-text="manual reorder point delayed purchase orders stockouts dynamic formulas safety stock z scores service level colour coded">
-      <div class="card-chart-area">
-        <canvas id="chart10"></canvas>
-        <span class="card-badge badge-green">✅ ELIMINATES MANUAL REORDER TRACKING</span>
-      </div>
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="tag tag-category">📦 Inventory</span>
-          <span class="tag tag-tool">Excel</span>
-        </div>
-        <div class="card-title">🔄 Reorder Point Automation Tool</div>
-        <span class="card-problem-label">▶ PROBLEM</span>
-        <p class="card-problem">Manual reorder point calculation leads to delayed purchase orders and frequent stockouts. Static reorder points don't adjust to changing demand or lead time.</p>
-        <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Excel model with dynamic reorder point formulas, colour coded alert list, and draft PO generation using Z score safety stock logic.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">full elimination of manual reorder tracking   100% automated reorder triggers for 200+ SKUs</p></div>
-        <div class="card-cta"><a href="project-10.html">Open Live Project →</a></div>
-      </div>
-    </div>
-
     <!-- PROJECT 11 -->
-    <div class="project-card fade-up" data-category="procurement" data-tools="sql" data-title="supplier lead time tracker" data-text="purchasing teams lead time accuracy supply planning erp po gr promised actual variance reliability score review flag">
+    <div class="project-card fade-up" data-category="procurement" data-tools="web" data-title="supplier lead time tracker" data-text="purchasing teams lead time accuracy supply planning erp po gr promised actual variance reliability score review flag">
       <div class="card-chart-area">
         <canvas id="chart11"></canvas>
-        <span class="card-badge badge-cyan">📦 IMPROVES ON TIME DELIVERY 25%</span>
+        <span class="card-badge badge-cyan">📦 IMPROVES ON TIME DELIVERY 25% ON SAMPLE DATA</span>
       </div>
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🛒 Procurement</span>
-          <span class="tag tag-tool">SQL</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">⏱ Supplier Lead Time Tracker</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Purchasing teams have no historical visibility into supplier lead time accuracy. Promised lead times in contracts often differ from actual performance.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">SQL tracker comparing promised vs actual lead time per supplier, calculating reliability scores and flagging &gt;20% variance for review.</p>
+        <p class="card-solution">Browser tracker comparing promised vs actual lead time per supplier, calculating reliability scores and flagging &gt;20% variance for review.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">up to 25% on time delivery improvement   Identifies top chronic late suppliers for performance management</p></div>
         <div class="card-cta"><a href="project-11.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 12 -->
-    <div class="project-card fade-up" data-category="logistics" data-tools="python" data-title="carbon footprint logistics" data-text="eu csrd scope 3 emissions glec framework modal shift road rail air co2 carriers distance load factor cargo weight">
+    <div class="project-card fade-up" data-category="logistics" data-tools="web" data-title="carbon footprint logistics" data-text="eu csrd scope 3 emissions glec framework modal shift road rail air co2 carriers distance load factor cargo weight">
       <div class="card-chart-area">
         <canvas id="chart12"></canvas>
         <span class="card-badge badge-green">🌱 ESG READY SCOPE 3 REPORTING</span>
@@ -1958,20 +2081,20 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🚚 Logistics</span>
-          <span class="tag tag-tool">Python</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">🌱 Carbon Footprint in Logistics</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">EU CSRD regulations require Scope 3 emissions reporting, but emissions data is fragmented across carriers and not calculated consistently.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Python tool calculating per shipment CO₂e using GLEC Framework. Includes modal shift scenario comparison (road vs rail vs air).</p>
+        <p class="card-solution">Browser tool calculating per shipment CO₂e using GLEC Framework. Includes modal shift scenario comparison (road vs rail vs air).</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">Scope 3 emissions quantification across 8 logistics lanes   ESG ready reporting structure</p></div>
         <div class="card-cta"><a href="project-12.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 13 -->
-    <div class="project-card fade-up" data-category="inventory" data-tools="power bi" data-title="inventory turnover benchmarker" data-text="inventory metrics isolation turnover ratios days on hand gmroi industry benchmarks retail fmcg industrial automotive rag status">
+    <div class="project-card fade-up" data-category="inventory" data-tools="web" data-title="inventory turnover benchmarker" data-text="inventory metrics isolation turnover ratios days on hand gmroi industry benchmarks retail fmcg industrial automotive rag status">
       <div class="card-chart-area">
         <canvas id="chart13"></canvas>
         <span class="card-badge badge-red">📊 BENCHMARKS VS INDUSTRY PEERS</span>
@@ -1979,106 +2102,62 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">📦 Inventory</span>
-          <span class="tag tag-tool">Power BI</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">📊 Inventory Turnover Benchmarker</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Companies manage inventory metrics in isolation with no visibility into whether turnover ratios are competitive versus industry benchmarks.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Power BI model comparing inventory turnover, DIO, dead stock %, and GMROI against sector benchmarks with RAG status.</p>
+        <p class="card-solution">Browser tool comparing inventory turnover, DIO, dead stock %, and GMROI against sector benchmarks with RAG status.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">surfaces trapped working capital (~€2.1M on sample data)   ITR benchmarking across 4 industry sectors</p></div>
         <div class="card-cta"><a href="project-13.html">Open Live Project →</a></div>
       </div>
     </div>
 
-    <!-- PROJECT 14 -->
-    <div class="project-card fade-up" data-category="forecasting" data-tools="ai python" data-title="demand sensing dashboard" data-text="monthly forecasting misses sudden demand signals pos point of sale weather google trends anomaly detection 2 standard deviations rolling baseline">
-      <div class="card-chart-area">
-        <canvas id="chart14"></canvas>
-        <span class="card-badge badge-red">📡 DETECTS DEMAND SHIFTS 2 WEEKS EARLY</span>
-      </div>
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="tag tag-category">📊 Forecasting</span>
-          <span class="tag tag-tool">AI</span>
-          <span class="tag tag-tool">Python</span>
-        </div>
-        <div class="card-title">📡 Demand Sensing Dashboard</div>
-        <span class="card-problem-label">▶ PROBLEM</span>
-        <p class="card-problem">Traditional monthly forecasting misses sudden demand signals from market events, competitor promotions, or weather patterns.</p>
-        <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">AI agent monitoring daily POS data with Python anomaly detection identifying deviations &gt;2&sigma; from rolling baseline and triggering alerts.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">detects demand shifts 2 weeks early   38% MAPE improvement over statistical baseline on sample data</p></div>
-        <div class="card-cta"><a href="project-14.html">Open Live Project →</a></div>
-      </div>
-    </div>
-
-    <!-- PROJECT 15 -->
-    <div class="project-card fade-up" data-category="procurement" data-tools="excel" data-title="procurement savings tracker" data-text="savings quantify present consistent finance approved negotiated reductions demand management va ve cost avoidance waterfall chart">
-      <div class="card-chart-area">
-        <canvas id="chart15"></canvas>
-        <span class="card-badge badge-amber">💶 TRACKS €MILLIONS IN VERIFIED SAVINGS</span>
-      </div>
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="tag tag-category">🛒 Procurement</span>
-          <span class="tag tag-tool">Excel</span>
-        </div>
-        <div class="card-title">💶 Procurement Savings Tracker</div>
-        <span class="card-problem-label">▶ PROBLEM</span>
-        <p class="card-problem">Procurement teams deliver savings but struggle to quantify and present them in a consistent, finance approved format. Without a tracker, claims lack credibility.</p>
-        <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Excel tracker categorising savings by type with finance sign off columns. Outputs executive ready waterfall chart and monthly pipeline report.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">annual savings tracking (~€2.3M on sample data)   80% hard savings verification logic with Finance sign off workflow</p></div>
-        <div class="card-cta"><a href="project-15.html">Open Live Project →</a></div>
-      </div>
-    </div>
-
     <!-- PROJECT 16 -->
-    <div class="project-card fade-up" data-category="logistics" data-tools="python" data-title="network optimization model" data-text="multi depot distribution rarely re evaluated demand patterns shift centre of gravity consolidate expand 3 scenarios 5 year total cost of ownership">
+    <div class="project-card fade-up" data-category="logistics" data-tools="web" data-title="network optimization model" data-text="multi depot distribution rarely re evaluated demand patterns shift centre of gravity consolidate expand 3 scenarios 5 year total cost of ownership">
       <div class="card-chart-area">
         <canvas id="chart16"></canvas>
-        <span class="card-badge badge-red">🗺 CUTS DISTRIBUTION COST 22%</span>
+        <span class="card-badge badge-red">🗺 CUTS DISTRIBUTION COST 18% ON SAMPLE DATA</span>
       </div>
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🚚 Logistics</span>
-          <span class="tag tag-tool">Python</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">🗺 Network Optimization Model</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Multi depot distribution networks are rarely re evaluated. Depot locations established years ago may now be generating excess transport cost.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Python optimization using weighted centre of gravity algorithm comparing current network vs 3 scenarios: 1, 2, or 3 depots.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">up to 22% distribution cost reduction   DC closure scenario with €1.4M/yr savings modeled via LP</p></div>
+        <p class="card-solution">Browser tool using a weighted centre of gravity method to compare the current network with 3 scenarios: 1, 2, or 3 depots.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">18% distribution cost reduction on sample data   DC closure scenario with €1.4M/yr savings on sample data</p></div>
         <div class="card-cta"><a href="project-16.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 17 -->
-    <div class="project-card fade-up" data-category="inventory" data-tools="sql excel" data-title="batch expiry risk manager" data-text="food pharmaceutical inventory written off expiry poor batch visibility fefo picking first expired first out warehouse locations days to expiry risk tier">
+    <div class="project-card fade-up" data-category="inventory" data-tools="web" data-title="batch expiry risk manager" data-text="food pharmaceutical inventory written off expiry poor batch visibility fefo picking first expired first out warehouse locations days to expiry risk tier">
       <div class="card-chart-area">
         <canvas id="chart17"></canvas>
-        <span class="card-badge badge-red">🗑 CUTS EXPIRY WASTE BY 35%</span>
+        <span class="card-badge badge-red">🗑 CUTS EXPIRY WASTE BY 35% ON SAMPLE DATA</span>
       </div>
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">📦 Inventory</span>
-          <span class="tag tag-tool">SQL</span>
-          <span class="tag tag-tool">Excel</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">⏳ Batch Expiry Risk Manager</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Food and pharma companies lose millions to write offs due to poor batch visibility. FEFO picking is not consistently enforced across locations.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">SQL system pulling batch expiry data from WMS, generating risk tiers and recommending redistribution or markdown actions.</p>
+        <p class="card-solution">Browser tool showing batch expiry data, risk tiers and recommended redistribution or markdown actions on sample data.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">prevents product write offs (~€380K on sample data)   FEFO compliance improvement up to 55%</p></div>
         <div class="card-cta"><a href="project-17.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 18 -->
-    <div class="project-card fade-up" data-category="forecasting" data-tools="power bi" data-title="forecast accuracy scorecard" data-text="demand planning forecast accuracy mape mean absolute percentage error bias tracking signal planner sku product family monthly trend">
+    <div class="project-card fade-up" data-category="forecasting" data-tools="web" data-title="forecast accuracy scorecard" data-text="demand planning forecast accuracy mape mean absolute percentage error bias tracking signal planner sku product family monthly trend">
       <div class="card-chart-area">
         <canvas id="chart18"></canvas>
         <span class="card-badge badge-cyan">📏 IMPROVES FORECAST BIAS DETECTION</span>
@@ -2086,20 +2165,20 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">📊 Forecasting</span>
-          <span class="tag tag-tool">Power BI</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">📏 Forecast Accuracy Scorecard</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Companies invest in demand planning but never measure forecast accuracy systematically. Planners repeat the same systematic biases each cycle.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">Power BI scorecard tracking MAPE, forecast bias, and tracking signal by product family, planner, and customer with drill down capability.</p>
+        <p class="card-solution">Browser scorecard tracking MAPE, forecast bias, and tracking signal by product family, planner, and customer on sample data.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">up to 30% forecast error reduction   Planner level bias decomposition across planning teams</p></div>
         <div class="card-cta"><a href="project-18.html">Open Live Project →</a></div>
       </div>
     </div>
 
     <!-- PROJECT 19 -->
-    <div class="project-card fade-up" data-category="procurement" data-tools="sql power bi" data-title="purchase order analytics hub" data-text="purchase orders erp actionable analytics cycle time supplier compliance spend concentration cycle time creation delivery po aging">
+    <div class="project-card fade-up" data-category="procurement" data-tools="web" data-title="purchase order analytics hub" data-text="purchase orders erp actionable analytics cycle time supplier compliance spend concentration cycle time creation delivery po aging">
       <div class="card-chart-area">
         <canvas id="chart19"></canvas>
         <span class="card-badge badge-cyan">🔍 FULL PO LIFECYCLE VISIBILITY</span>
@@ -2107,60 +2186,15 @@ footer {
       <div class="card-body">
         <div class="card-tags">
           <span class="tag tag-category">🛒 Procurement</span>
-          <span class="tag tag-tool">SQL</span>
-          <span class="tag tag-tool">Power BI</span>
+          <span class="tag tag-tool">Web tool</span>
         </div>
         <div class="card-title">🔍 Purchase Order Analytics Hub</div>
         <span class="card-problem-label">▶ PROBLEM</span>
         <p class="card-problem">Purchase orders are tracked in ERP but data is never surfaced into actionable analytics. PO cycle time, compliance, and spend concentration are invisible.</p>
         <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">SQL pipeline extracting PO data into analytics hub. Power BI tracks cycle time, spend by supplier, compliance rate, and open PO aging.</p>
+        <p class="card-solution">Browser hub showing PO cycle time, spend by supplier, compliance rate, and open PO aging on sample data.</p>
         <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">real time tracking of 1,200+ POs   41% reduction in 3 way match exceptions on sample data</p></div>
         <div class="card-cta"><a href="project-19.html">Open Live Project →</a></div>
-      </div>
-    </div>
-
-    <!-- PROJECT 20 -->
-    <div class="project-card fade-up" data-category="forecasting" data-tools="ai python" data-title="ai replenishment co pilot" data-text="demand planners 70 percent routine replenishment decisions ai automation live inventory dynamic reorder points short term forecast purchase recommendation 4 hours 45 minutes">
-      <div class="card-chart-area">
-        <canvas id="chart20"></canvas>
-        <span class="card-badge badge-green">🤖 AUTOMATES 80% OF REORDER DECISIONS</span>
-      </div>
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="tag tag-category">📊 Forecasting</span>
-          <span class="tag tag-tool">AI</span>
-          <span class="tag tag-tool">Python</span>
-        </div>
-        <div class="card-title">🤖 AI Replenishment Co Pilot</div>
-        <span class="card-problem-label">▶ PROBLEM</span>
-        <p class="card-problem">Demand planners spend 70% of their time on routine replenishment decisions   reviewing stock levels and creating POs   instead of strategic planning.</p>
-        <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">AI automation layer monitoring live inventory levels, running short term forecasts, and generating ranked purchase recommendations every morning. Reduces processing from 4 hours to 45 minutes.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">80% auto decision rate   Service level lift from 94.1% to 98.2% on simulated inventory</p></div>
-        <div class="card-cta"><a href="project-20.html">Open Live Project →</a></div>
-      </div>
-    </div>
-
-    <!-- PROJECT 21 -->
-    <div class="project-card fade-up" data-category="procurement" data-tools="ai n8n" data-title="ai tenant cost service charge allocator" data-text="service charge statements tenant split heating water waste pdfshift api gmail schedule trigger google sheets 4.5 hours to 15 seconds">
-      <div class="card-chart-area">
-        <canvas id="chart21"></canvas>
-        <span class="card-badge badge-cyan">🏢 AUTOMATES 100% OF SERVICE CHARGES</span>
-      </div>
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="tag tag-category">🛒 Procurement</span>
-          <span class="tag tag-tool">AI</span>
-          <span class="tag tag-tool">n8n</span>
-        </div>
-        <div class="card-title">🏢 AI Tenant Cost & Service Charge Allocator</div>
-        <span class="card-problem-label">▶ PROBLEM</span>
-        <p class="card-problem">Property managers spend hours auditing utility bills, calculating proportional tenant splits based on area or headcounts, compiling statements, and emailing them manually.</p>
-        <span class="card-solution-label">▶ SOLUTION</span>
-        <p class="card-solution">n8n workflow triggered monthly. It reads data from Google Sheets, loops through tenants, drafts HTML statements, calls the PDFShift API to generate PDFs, emails them via Gmail, and logs the audit log.</p>
-        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">100% automated statement drafts   Cycle time reduced from 4.5 hours to 15 seconds</p></div>
-        <div class="card-cta"><a href="project-21.html">Open Live Project →</a></div>
       </div>
     </div>
 
@@ -2168,38 +2202,6 @@ footer {
 
   </div><!-- /projectsGrid -->
 </section>
-
-<!-- ═══════ CASE STUDIES ═══════ -->
-<div class="case-studies-section" id="case-studies">
-  <div class="case-studies-inner">
-    <span class="section-eyebrow fade-up">// deep dives</span>
-    <h2 class="section-title fade-up">Featured Case Studies</h2>
-    <div class="case-studies-grid">
-
-      <a class="case-card fade-up" href="project-1.html">
-        <div class="case-emoji">🔴</div>
-        <div class="case-title">LogiRisk: Supply Chain Risk Monitor</div>
-        <p class="case-desc">Full AI powered risk scoring deployment. Demonstrates real time delay prediction, SOP extraction, and 6 month rolling risk forecasts built on Kaggle logistics datasets.</p>
-        <span class="case-link">Read Case Study →</span>
-      </a>
-
-      <a class="case-card fade-up" href="project-2.html">
-        <div class="case-emoji">📦</div>
-        <div class="case-title">Inventory Optimization Engine</div>
-        <p class="case-desc">Full ABC/XYZ segmentation model for 500+ SKUs with automated safety stock recalculation, dynamic reorder point triggers, and a 90 day forward stock level projection per SKU class.</p>
-        <span class="case-link">Read Case Study →</span>
-      </a>
-
-      <a class="case-card fade-up" href="project-3.html">
-        <div class="case-emoji">📈</div>
-        <div class="case-title">Demand Forecasting: Seasonal Model</div>
-        <p class="case-desc">Python SARIMA forecasting model trained on 3 years of retail sales data, delivering 12 month demand projections with confidence intervals and base / optimistic / pessimistic scenario toggles.</p>
-        <span class="case-link">Read Case Study →</span>
-      </a>
-
-    </div>
-  </div>
-</div>
 
 <!-- ═══════ ABOUT ═══════ -->
 <section id="about">
@@ -2211,24 +2213,39 @@ footer {
     <div>
       <span class="subsection-title">Technical Skills</span>
       <div class="skills-grid">
-        <div class="skill-badge">Power BI</div>
-        <div class="skill-badge">Advanced DAX</div>
+        <div class="skill-badge">Claude API</div>
+        <div class="skill-badge">Claude Code</div>
+        <div class="skill-badge">Claude skills</div>
+        <div class="skill-badge">Codex</div>
+        <div class="skill-badge">ChatGPT</div>
+        <div class="skill-badge">Prompt engineering</div>
+        <div class="skill-badge">AI agents</div>
+        <div class="skill-badge">Voice agents</div>
+        <div class="skill-badge">RAG</div>
+        <div class="skill-badge">Chunking</div>
+        <div class="skill-badge">Embeddings</div>
+        <div class="skill-badge">LLM evaluation</div>
+        <div class="skill-badge">n8n</div>
+        <div class="skill-badge">Zapier</div>
+        <div class="skill-badge">REST APIs</div>
+        <div class="skill-badge">Webhooks</div>
+        <div class="skill-badge">JSON</div>
+        <div class="skill-badge">MCP</div>
         <div class="skill-badge">Python</div>
-        <div class="skill-badge">SQL</div>
+        <div class="skill-badge">JavaScript</div>
+        <div class="skill-badge">GitHub</div>
+        <div class="skill-badge">Google Workspace</div>
+        <div class="skill-badge">monday.com</div>
+        <div class="skill-badge">Twilio</div>
+        <div class="skill-badge">AWS SQS</div>
+        <div class="skill-badge">AWS Textract</div>
         <div class="skill-badge">Excel</div>
-        <div class="skill-badge">Power Query</div>
-        <div class="skill-badge">SAP ERP</div>
-        <div class="skill-badge">Demand Planning</div>
-        <div class="skill-badge">ABC/XYZ</div>
-        <div class="skill-badge">Risk Monitoring</div>
-        <div class="skill-badge">GitHub Actions</div>
-        <div class="skill-badge">AI Automation</div>
       </div>
 
       <span class="subsection-title">Languages</span>
       <div class="lang-badges">
-        <span class="lang-badge english">🇬🇧 English   Native</span>
-        <span class="lang-badge german">🇩🇪 German   Intermediate</span>
+        <span class="lang-badge english">🇬🇧 English: Native</span>
+        <span class="lang-badge german">🇩🇪 German: B2</span>
       </div>
 
       <span class="subsection-title">Education</span>
@@ -2236,17 +2253,17 @@ footer {
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-title">MA European Business Management</div>
+            <div class="timeline-title">M.A. European Business Management</div>
             <div class="timeline-org">TH Wildau, Germany</div>
-            <div class="timeline-date">Graduated January 2026   Thesis: Return policies at Zara & New Yorker Berlin</div>
+            <div class="timeline-date">09/2022 to 01/2026. Thesis on return policies in fashion retail</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-title">BSc Economics</div>
+            <div class="timeline-title">B.Sc. Economics</div>
             <div class="timeline-org">University of Nigeria, Nsukka</div>
-            <div class="timeline-date">2011   2015</div>
+            <div class="timeline-date">09/2011 to 08/2015</div>
           </div>
         </div>
       </div>
@@ -2256,18 +2273,18 @@ footer {
     <div>
       <span class="subsection-title">What I Bring</span>
       <p class="about-text">
-        I don't just analyse supply chains   I build tools that fix them. The 21 live projects in this portfolio aren't exercises; they're production ready dashboards, forecasting engines, and optimisation models built to solve the exact problems that cost businesses money: stockouts, write offs, late deliveries, hidden freight spend, and demand blind spots.
+        I am an AI Automation Intern at Erste Hausverwaltung GmbH in Köln. In my own projects I look for work people repeat by hand and build something that does it for them, mostly with n8n.
       </p>
       <p class="about-text">
-        What makes me different is the combination of real floor level operations experience and modern analytics capability. I've worked inside warehouses and logistics teams   I know where the data breaks down, where planners cut corners under pressure, and what a KPI looks like when it's being gamed. That context makes my analysis sharper and my recommendations easier for operations teams to actually adopt.
+        I did not start in tech. I ran operations at a lounge in Nigeria, then worked in warehouses, logistics and events in Berlin while studying for my Master's. That background helps me ask the right question before I build anything: who does this work today, and what goes wrong when they are busy?
       </p>
       <p class="about-text">
-        Give me a dataset, a broken process, or an unanswered business question   and I'll return a structured solution, a working dashboard, and a clear path to measurable improvement. I'm ready to contribute from day one and grow fast in any team that takes supply chain performance seriously.
+        I also test before I trust. I wrote a Python script that evaluates Claude API classifiers against LangSmith test datasets. I am looking for a full time junior role in AI automation, workflow automation or software integration.
       </p>
 
       <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom: 28px;">
         <a href="mailto:Dialaekwechibuike@gmail.com?subject=CV%20Request%20-%20Portfolio&body=Hi%20Chibuike%2C%20I%27d%20like%20to%20see%20your%20CV." class="btn-primary" style="font-size:0.78rem; padding:10px 20px;">✉ Request CV</a>
-        <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank" rel="noopener" class="btn-ghost" style="font-size:0.78rem; padding:10px 20px;">LinkedIn →</a>
+        <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank" rel="noopener" class="btn-ghost" style="font-size:0.78rem; padding:10px 20px;">LinkedIn →</a>
       </div>
 
       <span class="subsection-title">Work Experience</span>
@@ -2275,33 +2292,41 @@ footer {
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-title">Logistics & Events Operative</div>
+            <div class="timeline-title">AI Automation Intern</div>
+            <div class="timeline-org">Erste Hausverwaltung GmbH, Köln</div>
+            <div class="timeline-date">07/2026 to present</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-title">Working Student, Logistics and Events</div>
             <div class="timeline-org">Young Talents GmbH, Berlin</div>
-            <div class="timeline-date">May 2024   June 2025</div>
+            <div class="timeline-date">05/2024 to 06/2025</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-title">Warehouse Operative</div>
+            <div class="timeline-title">Working Student, Warehouse Operations</div>
             <div class="timeline-org">Amazon Fresh via Job and Talent, Berlin</div>
-            <div class="timeline-date">September 2023   April 2024</div>
+            <div class="timeline-date">09/2023 to 04/2024</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-title">Hospitality & Events Operative</div>
+            <div class="timeline-title">Hospitality and Events Operative</div>
             <div class="timeline-org">Gutendorf GmbH, Berlin</div>
-            <div class="timeline-date">May 2022   August 2023</div>
+            <div class="timeline-date">05/2022 to 08/2023</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-title">Hospitality Operations Lead</div>
+            <div class="timeline-title">Operations Lead</div>
             <div class="timeline-org">Orange Xclusive Lounge, Nigeria</div>
-            <div class="timeline-date">July 2018   December 2021</div>
+            <div class="timeline-date">07/2018 to 12/2021</div>
           </div>
         </div>
       </div>
@@ -2310,49 +2335,13 @@ footer {
 </section>
 
 
-<!-- ═══════ TESTIMONIALS ═══════ -->
-<section class="testimonials-section" id="testimonials">
-  <span class="section-eyebrow fade-up">// social proof</span>
-  <h2 class="section-title fade-up">What They Say</h2>
-  <p class="section-sub fade-up">Feedback from colleagues, supervisors, and academic mentors who've seen the work first hand.</p>
-
-  <div class="testimonials-grid">
-
-    <div class="testimonial-card fade-up">
-      <div class="testimonial-stars">★★★★★</div>
-      <p class="testimonial-text">
-        "Chibuike demonstrated a strong ability to connect operational practice with rigorous analytical thinking. His Master's thesis on return logistics at Zara and New Yorker Berlin was both methodologically sound and practically grounded   exactly the kind of work we look for at this level."
-      </p>
-      <div class="testimonial-author">
-        <div class="testimonial-avatar">LG</div>
-        <div>
-          <div class="testimonial-name">Prof. Lydia Goese &amp; Prof. Dominguez Lacasa</div>
-          <div class="testimonial-role">Thesis Supervisors   TH Wildau, Germany</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="testimonial-card fade-up">
-      <div class="testimonial-stars">★★★★★</div>
-      <p class="testimonial-text">
-        "Chibuike helped me build a set of financial and operational dashboards that genuinely changed how I work at Pentixapharm AG. Beyond just building the tools, he took the time to walk me through the logic   his mentorship gave me the confidence to adopt the dashboards independently and apply them to real problems in my day to day work."
-      </p>
-      <div class="testimonial-author">
-        <div class="testimonial-avatar">ML</div>
-        <div>
-          <div class="testimonial-name">Mourad Labadi</div>
-          <div class="testimonial-role">Financial Expert   Pentixapharm AG</div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="references-block fade-up" style="margin-top: 60px; text-align: center; padding: 40px; border-radius: 20px; background: rgba(0, 229, 255, 0.02); border: 1px solid var(--border);">
+<!-- ═══════ REFERENCES ═══════ -->
+<section class="testimonials-section" id="references">
+  <div class="references-block fade-up" style="margin-top: 0; text-align: center; padding: 40px; border-radius: 20px; background: rgba(0, 229, 255, 0.02); border: 1px solid var(--border);">
     <h3 style="font-family: 'Space Mono', monospace; font-size: 1.2rem; color: var(--cyan); margin-bottom: 24px;">Official Work References / Arbeitszeugnisse</h3>
     <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
       <a href="Arbeitszeugnis.pdf" target="_blank" class="btn-ghost" style="padding: 16px 28px; font-size: 0.95rem; border: 1px solid rgba(0,229,255,0.3); border-radius: 12px; display: inline-flex; align-items: center; gap: 10px;">
-        <span style="font-size: 1.4rem;">📄</span> Young Talent GmbH
+        <span style="font-size: 1.4rem;">📄</span> Young Talents GmbH
       </a>
       <a href="Zeugnis_Job_and_Talent.pdf" target="_blank" class="btn-ghost" style="padding: 16px 28px; font-size: 0.95rem; border: 1px solid rgba(0,229,255,0.3); border-radius: 12px; display: inline-flex; align-items: center; gap: 10px;">
         <span style="font-size: 1.4rem;">📄</span> Job & Talent Reference
@@ -2367,11 +2356,11 @@ footer {
   <div class="contact-inner">
     <div class="seeking-badge fade-up">
       <span class="blink-dot"></span>
-      ACTIVELY SEEKING OPPORTUNITIES IN BERLIN
+      OPEN TO JUNIOR ROLES IN BERLIN, NRW OR REMOTE
     </div>
-    <h2 class="section-title fade-up" style="text-align:center;">Ready to Hire? Let's Talk</h2>
+    <h2 class="section-title fade-up" style="text-align:center;">Let's Talk</h2>
     <p class="section-sub fade-up" style="text-align:center; margin:12px auto 0;">
-      I'm available for entry level and junior roles in supply chain analytics, operations intelligence, and data analysis. Based in Berlin   open to hybrid and full time positions.
+      I am looking for full time junior roles in AI automation, workflow automation, AI engineering, software integration and low code. I am based in Köln. Berlin and NRW are my preferred locations, and remote is welcome.
     </p>
 
     <a href="mailto:Dialaekwechibuike@gmail.com" class="contact-email-card fade-up">
@@ -2391,7 +2380,7 @@ footer {
     </a>
 
     <div class="contact-links fade-up">
-      <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank" rel="noopener" class="btn-ghost" style="font-size:0.8rem; padding:10px 20px;">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank" rel="noopener" class="btn-ghost" style="font-size:0.8rem; padding:10px 20px;">LinkedIn</a>
       <a href="https://github.com/dialaekwechibuike" target="_blank" rel="noopener" class="btn-ghost" style="font-size:0.8rem; padding:10px 20px;">GitHub ↗</a>
 
       <a href="mailto:Dialaekwechibuike@gmail.com?subject=CV%20Request%20-%20Portfolio&body=Hi%20Chibuike%2C%20I%27d%20like%20to%20see%20your%20CV." class="btn-primary" style="font-size:0.78rem; padding:10px 20px;">✉ Request CV</a>
@@ -2407,10 +2396,10 @@ footer {
 <!-- FOOTER -->
 <footer>
   <div class="footer-copy">
-    © 2026 Chibuike Dialaekwe   chibuike analytics.tech   Berlin, Germany
+    © 2026 Chibuike Dialaekwe · chibuike-analytics.tech · Köln, Germany
   </div>
   <div class="footer-links">
-    <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="mailto:Dialaekwechibuike@gmail.com">Email</a>
   </div>
 </footer>
@@ -2463,7 +2452,7 @@ function closeMobile() {
 
 /* ─── TYPING ANIMATION ─── */
 const typingTarget = document.getElementById('typingText');
-const fullText = 'Supply Chain Analytics · AI Automation · Operations Intelligence';
+const fullText = 'Junior AI and Workflow Automation | Software Integration';
 let charIndex = 0;
 function typeNext() {
   if (charIndex < fullText.length) {

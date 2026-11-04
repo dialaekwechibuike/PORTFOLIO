@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Demand Forecast   Seasonal Planner | Chibuike Dialaekwe</title>
-<meta name="description" content="Python SARIMA forecasting model delivering 12-month demand projections with confidence intervals and scenario planning for seasonal retail demand.">
+<title>Demand Forecast | Seasonal Planner | Chibuike Dialaekwe</title>
+<meta name="description" content="Browser demo of a seasonal demand forecast delivering 12 month demand projections with confidence intervals and scenario planning for seasonal retail demand.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -151,7 +151,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 <nav>
   <a class="nav-brand" href="index.html">
     <div class="nav-avatar">CD</div>
-    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </a>
   <ul class="nav-links">
     <li><a href="index.html#projects">Projects</a></li>
@@ -161,6 +161,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
   </ul>
 </nav>
 
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb">
   <a href="index.html">Home</a><span>/</span>
   <a href="index.html#projects">Projects</a><span>/</span>
@@ -174,12 +175,11 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <h1 class="project-title">📈 Demand Forecast  <br><span>Seasonal Planner</span></h1>
     <div class="project-meta">
       <span class="meta-tag meta-cat">📊 Forecasting</span>
-      <span class="meta-tag meta-tool">Python</span>
-      <span class="meta-tag meta-tool">AI / SARIMA</span>
+      <span class="meta-tag meta-tool">Web tool</span>
       <span class="meta-tag meta-tool">3 Years Historical Data</span>
     </div>
     <p class="project-summary">
-      Python SARIMA forecasting model trained on 3 years of retail sales data. Delivers 12 month forward demand estimates with upper/lower confidence intervals and a scenario toggle   aligning commercial and supply chain forecasts in a single model.
+      Browser demo of a seasonal demand forecast on simulated retail sales data. Shows 12 month forward demand estimates with upper/lower confidence intervals and a scenario toggle   aligning commercial and supply chain forecasts in a single model.
       <span class="mape-badge">✓ MAPE: 8.4%</span>
     </p>
   </div>
@@ -257,7 +257,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="panel-card panel-problem">
       <div class="panel-header ph-red">▶ Problem</div>
       <ul>
-        <li>Seasonal demand spikes are consistently underplanned by 18 35%, leading to lost sales in peak months and expensive overstock in off peak periods.</li>
+        <li>Seasonal demand spikes are consistently underplanned by 18 to 35%, leading to lost sales in peak months and expensive overstock in off peak periods.</li>
         <li>Finance teams and supply chain planners use entirely different numbers   finance based on revenue targets, supply chain on last year's actuals plus a manual uplift.</li>
         <li>No statistical decomposition of demand signal: trend, seasonality, and noise are treated as a single undifferentiated number, making the forecast unpredictable.</li>
         <li>Manual forecast adjustments by category managers introduce systematic upward bias   on average 12% above realised demand   inflating purchasing plans.</li>
@@ -266,7 +266,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="panel-card panel-solution">
       <div class="panel-header ph-cyan">▶ Solution</div>
       <ul>
-        <li>Python SARIMA(2,1,2)(1,1,1,12) model fitted on 36 months of retail sales data per product category. Seasonal order 12 captures annual patterns; differencing removes non stationarity.</li>
+        <li>Demo based on the SARIMA(2,1,2)(1,1,1,12) method on 36 months of simulated retail sales data per product category. Seasonal order 12 captures annual patterns; differencing removes non stationarity.</li>
         <li>Model decomposes demand into trend, seasonal index, and residual components, giving planners visibility into which part of demand is predictable vs genuinely uncertain.</li>
         <li>95% confidence intervals (±15%) rendered as a shaded band on the forecast chart   giving procurement teams a structured buffer range instead of a single number.</li>
         <li>Scenario toggle (base / optimistic / pessimistic) adjusts seasonal multiplier ±20%, enabling aligned planning conversations between commercial and supply chain teams.</li>
@@ -275,11 +275,11 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="panel-card panel-findings">
       <div class="panel-header ph-green">▶ Key Findings</div>
       <ul>
-        <li>The SARIMA model achieved 8.4% MAPE on out of sample test data   versus 23.1% for the manual forecast process it replaced. A 14.7 point accuracy improvement.</li>
+        <li>The demo figures show 8.4% MAPE for a SARIMA style forecast versus 23.1% for a manual forecast. A 14.7 point accuracy improvement.</li>
         <li>Apparel shows the sharpest seasonal peak: November December demand is 2.4× the annual average. This was consistently underplanned by 28% in prior years.</li>
         <li>Electronics demand has a strong secondary peak in August (back to school) equal to 75% of the December peak   a pattern the manual forecast entirely missed for 2 consecutive years.</li>
-        <li>FMCG demand is the most stable (seasonal index range: 0.88 1.14) and benefits least from sophisticated modelling   a simple moving average outperforms SARIMA for this category.</li>
-        <li>Promotional uplifts add an average 31% demand spike lasting 2 3 weeks. Incorporating a promotional flag as an exogenous regressor reduced forecast error during promo periods by 44%.</li>
+        <li>FMCG demand is the most stable (seasonal index range: 0.88 to 1.14) and benefits least from sophisticated modelling   a simple moving average outperforms SARIMA for this category.</li>
+        <li>Promotional uplifts add an average 31% demand spike lasting 2 to 3 weeks. Incorporating a promotional flag as an exogenous regressor reduced forecast error during promo periods by 44%.</li>
       </ul>
     </div>
   </div>
@@ -337,10 +337,10 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="advice-card">
       <div class="advice-title">💡 Practical Recommendations</div>
       <ul>
-        <li>Invest in seasonal decomposition modelling before your next peak season planning cycle. Even a simple SARIMA model fitted on 24+ months of data outperforms manual forecast adjustments by 30 40% on MAPE. The Python implementation takes one experienced analyst 2 3 days to build.</li>
+        <li>Invest in seasonal decomposition modelling before your next peak season planning cycle. Even a simple SARIMA model fitted on 24+ months of data outperforms manual forecast adjustments by 30 to 40% on MAPE. The implementation takes one experienced analyst 2 to 3 days to build.</li>
         <li>Align commercial and supply chain forecasts in a single shared model   not two separate spreadsheets. The act of sitting finance and supply chain around the same number eliminates the most expensive source of forecast error: departmental assumption gaps.</li>
         <li>Always show confidence intervals, not just a point forecast. A single number gives false certainty. A shaded band forces buyers and planners to think about range, which produces better safety stock decisions and more honest budget conversations.</li>
-        <li>Treat promotional events as explicit regressors in your model, not as manual post hoc adjustments. A promotional flag variable with estimated uplift (drawn from historical promo data) typically reduces promotional period forecast error by 35 50%.</li>
+        <li>Treat promotional events as explicit regressors in your model, not as manual post hoc adjustments. A promotional flag variable with estimated uplift (drawn from historical promo data) typically reduces promotional period forecast error by 35 to 50%.</li>
       </ul>
       <div class="key-takeaway">
         <span class="kt-label">⚡ Key Takeaway</span>

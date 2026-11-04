@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Supplier Risk Scorecard | Chibuike Dialaekwe</title>
-<meta name="description" content="Power BI scorecard rating 30 suppliers across 5 risk dimensions with composite scoring, automated alerts, and 6-month disruption probability forecasts.">
+<meta name="description" content="Browser scorecard rating 30 sample suppliers across 5 risk dimensions with composite scoring, automated alerts, and 6 month disruption probability forecasts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -162,7 +162,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 <nav>
   <a class="nav-brand" href="index.html">
     <div class="nav-avatar">CD</div>
-    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </a>
   <ul class="nav-links">
     <li><a href="index.html#projects">Projects</a></li>
@@ -171,6 +171,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <li><button id="themeToggle" title="Toggle theme">☀️</button></li>
   </ul>
 </nav>
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb">
   <a href="index.html">Home</a><span>/</span>
   <a href="index.html#projects">Projects</a><span>/</span>
@@ -183,11 +184,11 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <h1 class="project-title">⚠️ Supplier<br><span>Risk Scorecard</span></h1>
     <div class="project-meta">
       <span class="meta-tag meta-cat">🛒 Procurement</span>
-      <span class="meta-tag meta-tool">Power BI</span>
+      <span class="meta-tag meta-tool">Web tool</span>
       <span class="meta-tag meta-tool">30 Suppliers</span>
       <span class="meta-tag meta-tool">5 Risk Dimensions</span>
     </div>
-    <p class="project-summary">Power BI scorecard rating 30 suppliers across 5 weighted dimensions   on time delivery, lead time variance, quality defect rate, financial stability, and geographic risk. Composite score triggers automatic alerts when any supplier falls below the 60 point safety threshold.</p>
+    <p class="project-summary">Browser scorecard rating 30 sample suppliers across 5 weighted dimensions   on time delivery, lead time variance, quality defect rate, financial stability, and geographic risk. Composite score triggers automatic alerts when any supplier falls below the 60 point safety threshold.</p>
   </div>
 
   <!-- KPIs -->
@@ -202,7 +203,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     </div>
     <div class="kpi-card">
       <span class="kpi-value kv-amber">11</span>
-      <span class="kpi-label">Medium Risk (50 70)</span>
+      <span class="kpi-label">Medium Risk (50 to 70)</span>
     </div>
     <div class="kpi-card">
       <span class="kpi-value kv-green">12</span>
@@ -294,15 +295,15 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
         <li>Supplier reliability issues were discovered only after production halts and quality failures   reactive firefighting rather than proactive risk management was the norm.</li>
         <li>No standardised supplier scoring framework meant that buyer assessments were subjective, inconsistent, and impossible to compare across categories or regions.</li>
         <li>Geographic concentration risk was invisible: 40% of spend was sourced from suppliers in two countries with elevated political or logistics instability, with no mitigation strategy in place.</li>
-        <li>Financial instability in the supply base went unmonitored   two suppliers entered administration in 18 months, each causing 6 8 weeks of supply disruption and emergency sourcing costs.</li>
+        <li>Financial instability in the supply base went unmonitored   two suppliers entered administration in 18 months, each causing 6 to 8 weeks of supply disruption and emergency sourcing costs.</li>
       </ul>
     </div>
     <div class="panel-card panel-solution">
       <div class="panel-header ph-cyan">▶ Solution</div>
       <ul>
         <li>Five dimension composite scoring model: OTD rate (25%), lead time variance (20%), quality defect rate (25%), financial stability indicator (20%), and geographic risk score (10%).</li>
-        <li>Data sources: ERP PO/GR records for OTD and lead time, quality system for defect rates, credit agency scores for financial stability, and country risk indices (Euler Hermes) for geo risk.</li>
-        <li>Power BI dashboard auto refreshes monthly. Alert fires when composite score drops below 60, or when any single dimension score drops below 40 (red flag threshold).</li>
+        <li>Data sources: ERP PO/GR records for OTD and lead time, quality system for defect rates, credit agency scores for financial stability, and country risk indices for geo risk.</li>
+        <li>Alert fires when composite score drops below 60, or when any single dimension score drops below 40 (red flag threshold).</li>
         <li>Scores are trended over 6 months   a declining trajectory triggers a "Watch" flag even if the current score is still in the amber zone, giving buyers early warning before a breach.</li>
       </ul>
     </div>
@@ -334,7 +335,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
       <div class="chart-wrap"><canvas id="chartForecast"></canvas></div>
     </div>
     <div class="forecast-summary">
-      <strong>Base scenario:</strong> Average disruption probability for the 7 high risk suppliers is projected to remain at 34 38% over the next 6 months without active intervention   meaning a statistically likely disruption event in at least 2 3 of those suppliers within the year. <strong>With mitigation actions:</strong> Implementing dual sourcing for the 3 sole source high risk suppliers and initiating quarterly review calls reduces projected disruption probability to 18 22%   below the 25% internal threshold. <strong>Geo risk escalation:</strong> If political or logistics instability increases in Eastern Europe, projected disruption probability for 4 affected suppliers climbs to 52 58%, requiring emergency buffer stock of 6 8 weeks for critical components.
+      <strong>Base scenario:</strong> Average disruption probability for the 7 high risk suppliers is projected to remain at 34 to 38% over the next 6 months without active intervention   meaning a statistically likely disruption event in at least 2 to 3 of those suppliers within the year. <strong>With mitigation actions:</strong> Implementing dual sourcing for the 3 sole source high risk suppliers and initiating quarterly review calls reduces projected disruption probability to 18 to 22%   below the 25% internal threshold. <strong>Geo risk escalation:</strong> If political or logistics instability increases in Eastern Europe, projected disruption probability for 4 affected suppliers climbs to 52 to 58%, requiring emergency buffer stock of 6 to 8 weeks for critical components.
     </div>
   </div>
 
@@ -372,13 +373,13 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
       <div class="advice-title">💡 Practical Recommendations</div>
       <ul>
         <li>Build a supplier risk scorecard before your next supplier review cycle. Weighting on time delivery and lead time variance most heavily (40% combined) gives you the fastest signal of deteriorating supplier performance   these two metrics are available from ERP data you already have.</li>
-        <li>Never rely on a single supplier for a critical component without a qualified backup. Sole source relationships are a business continuity liability. The cost of qualifying a second supplier (typically €5,000 15,000 in audit and testing) is always less than the cost of one supply disruption event.</li>
+        <li>Never rely on a single supplier for a critical component without a qualified backup. Sole source relationships are a business continuity liability. The cost of qualifying a second supplier (typically €5,000 to €15,000 in audit and testing) is always less than the cost of one supply disruption event.</li>
         <li>Score trend matters as much as score level. A supplier at 62 (amber) with 3 consecutive months of decline is more dangerous than one at 58 (amber) with 3 months of improvement. Build trending into your scorecard   a declining trajectory should trigger review even before the threshold is breached.</li>
         <li>Share the scorecard with your suppliers annually. Transparency drives improvement   suppliers who see their scores relative to peers consistently improve OTD and defect rates within two review cycles. It also signals that you are a sophisticated, data driven buyer worth performing well for.</li>
       </ul>
       <div class="key-takeaway">
         <span class="kt-label">⚡ Key Takeaway</span>
-        <p class="kt-text">The most expensive supply chain event is always the one you didn't see coming. A supplier risk scorecard built from data you already have   ERP delivery records, quality system defect rates, and a credit score feed   costs less than a week of analyst time to build and can prevent supply disruptions worth 10 100× that investment. Start with your top 20 suppliers by spend and build from there.</p>
+        <p class="kt-text">The most expensive supply chain event is always the one you didn't see coming. A supplier risk scorecard built from data you already have   ERP delivery records, quality system defect rates, and a credit score feed   costs less than a week of analyst time to build and can prevent supply disruptions worth 10 to 100× that investment. Start with your top 20 suppliers by spend and build from there.</p>
       </div>
     </div>
   </div>
@@ -424,7 +425,7 @@ function txtColor(){return isDark()?'#e8eaf6':'#0f1117'}
 /* SUPPLIER DATA */
 const supplierNames=[
   'Kovač Chemicals','TransEurope GmbH','MRO Direct AG','PackPro Solutions','TechServ Berlin',
-  'Böhler Industrial','Chemex Europe','ProPack AG','ServiceCore GmbH','Zenith Components',
+  'Bergland Industrial','Chemex Europe','ProPack AG','ServiceCore GmbH','Zenith Components',
   'Hartmann Logistics','Delta Packaging','Sigma Materials','Vega Industries','Atlas Supply',
   'Nordic Components','Iberian Parts','Balkan Metals','Rhein Supplies','Baltic Tech',
   'Alpin Chemicals','Westfalen Parts','Donau Metals','Elbe Industrial','Spree Components',

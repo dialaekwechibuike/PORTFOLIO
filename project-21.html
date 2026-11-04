@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-<title>AI Tenant Cost & Service Charge Allocator (Nebenkostenassistent) | Chibuike Dialaekwe</title>
+<title>n8n Nebenkostenassistent | Chibuike Dialaekwe</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <style>
@@ -160,15 +160,16 @@ tr:hover td{background:var(--surface2);}
   </div>
 </nav>
 
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">My own hands on n8n workflow. This page uses simulated data, so its figures are not results delivered at a company.</div>
 <div class="hero">
   <div class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#projects">Projects</a> › Project 21</div>
-  <div class="badge">AUTOMATES 100% OF UTILITY COST ALLOCATIONS</div>
-  <h1>AI Tenant Cost & Service Charge <span>Allocator</span></h1>
+  <div class="badge">N8N WORKFLOW</div>
+  <h1>n8n <span>Nebenkostenassistent</span></h1>
   <div class="hero-meta">
-    <div class="meta-tag"><strong>Category:</strong> Procurement</div>
+    <div class="meta-tag"><strong>Category:</strong> Automation</div>
     <div class="meta-tag"><strong>Tools:</strong> n8n   Google Sheets   PDFShift API   Gmail API</div>
     <div class="meta-tag"><strong>Scope:</strong> 12 Tenants   17 Cost Categories (§2 BetrKV)</div>
-    <div class="meta-tag"><strong>Impact:</strong> Cycle time reduced from 4.5 hours to 15 seconds</div>
+    <div class="meta-tag"><strong>What it does:</strong> One PDF per tenant, emailed and logged</div>
     <div class="meta-tag"><strong>Period:</strong> Mar 2026   May 2026</div>
   </div>
 </div>
@@ -208,14 +209,9 @@ tr:hover td{background:var(--surface2);}
       <div class="kpi-sub"><span class="tag tag-neu">Across 17 BetrKV categories</span></div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Tenant Billing Disputes</div>
-      <div class="kpi-value">0<span style="font-size:1rem">%</span></div>
-      <div class="kpi-sub"><span class="tag tag-down">↓ full formula audit trail</span></div>
-    </div>
-    <div class="kpi-card">
       <div class="kpi-label">Audit Logs Appended</div>
       <div class="kpi-value">100<span style="font-size:1rem">%</span></div>
-      <div class="kpi-sub"><span class="tag tag-up">Auto-logged on delivery</span></div>
+      <div class="kpi-sub"><span class="tag tag-up">Logged automatically on delivery</span></div>
     </div>
   </div>
 </div>
@@ -232,12 +228,12 @@ tr:hover td{background:var(--surface2);}
     <div class="psf-card solution">
       <div class="psf-label">Solution</div>
       <h3>Scheduled n8n automation with PDFShift & Gmail API</h3>
-      <p>Built a scheduled data-driven n8n workflow. The workflow fires on the 15th of every month, reads the clean tenant directory (File 2) from Google Sheets, loops through each tenant row, converts service charge HTML templates into professional branded PDFs using the **PDFShift API**, sends them via the **Gmail API**, and logs confirmation entries into a Sent Log sheet.</p>
+      <p>Built a scheduled data driven n8n workflow. The workflow fires on the 15th of every month, reads the clean tenant directory (File 2) from Google Sheets, loops through each tenant row, converts service charge HTML templates into professional branded PDFs using the **PDFShift API**, sends them via the **Gmail API**, and logs confirmation entries into a Sent Log sheet.</p>
     </div>
     <div class="psf-card findings">
       <div class="psf-label">Findings</div>
-      <h3>Operation compressed from hours to 15 seconds with zero math errors</h3>
-      <p>Delivered 144 tenant statement drafts across 12 units. Statement loop cycle time crashed by 99.9%. Clear separation between the detailed accounting workbook (File 1: the engine) and the clean automation sheet (File 2: the fuel) protects data sanity, while n8n's "On Error -> Continue" rule prevents bad emails from halting the entire billing batch.</p>
+      <h3>Separating the workbook from the automation sheet kept the workflow simple</h3>
+      <p>Delivered 144 tenant statement drafts across 12 units. Clear separation between the detailed accounting workbook (File 1: the engine) and the clean automation sheet (File 2: the fuel) protects data sanity, while n8n's "On Error -> Continue" rule prevents bad emails from halting the entire billing batch.</p>
     </div>
   </div>
 </div>
@@ -260,7 +256,7 @@ tr:hover td{background:var(--surface2);}
       <a href="n8n_workflow.png" target="_blank" title="Click to view full screen">
         <img src="n8n_workflow.png" alt="n8n Workflow Canvas" style="max-width:100%; height:auto; border-radius:6px; border:1px solid var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.3); transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.005)'" onmouseout="this.style.transform='scale(1)'" />
       </a>
-      <p style="font-size:0.75rem; color:var(--muted); margin-top:0.75rem;">Click the image to open the full-resolution screenshot in a new window.</p>
+      <p style="font-size:0.75rem; color:var(--muted); margin-top:0.75rem;">Click the image to open the full resolution screenshot in a new window.</p>
     </div>
 
     <!-- Tab 2: Video Demo -->
@@ -336,7 +332,7 @@ tr:hover td{background:var(--surface2);}
     <div class="download-card">
       <div class="download-info">
         <h3>📊 Accounting Workbook (The "Engine")</h3>
-        <p>This is the master German <strong>Betriebskostenabrechnung</strong> spreadsheet. Built for property managers, it manages building master data, all 17 operating-cost categories under §2 BetrKV, invoice records, and tenant calculations reconciled to the cent.</p>
+        <p>This is the master German <strong>Betriebskostenabrechnung</strong> spreadsheet. Built for property managers, it manages building master data, all 17 operating cost categories under §2 BetrKV, invoice records, and tenant calculations reconciled to the cent.</p>
       </div>
       <a class="btn-download" href="ABC_Betriebskostenverwaltung_2026.xlsx" download>⬇ Download Accounting Workbook (Excel)</a>
     </div>
@@ -344,7 +340,7 @@ tr:hover td{background:var(--surface2);}
     <div class="download-card">
       <div class="download-info">
         <h3>⚡ Clean Automation Sheet (The "Fuel")</h3>
-        <p>A machine-ready version designed specifically for n8n. Features clean headers in Row 1 with one row per tenant (names, emails, units, months, costs, totals, addresses) without merged cells or headings for flawless API parsing.</p>
+        <p>A machine ready version designed specifically for n8n. Features clean headers in Row 1 with one row per tenant (names, emails, units, months, costs, totals, addresses) without merged cells or headings for flawless API parsing.</p>
       </div>
       <a class="btn-download" href="ABC_GmbH_Tenant_Cost_Notification.xlsx" download>⬇ Download Automation Sheet (Excel)</a>
     </div>
@@ -401,7 +397,7 @@ tr:hover td{background:var(--surface2);}
   <div class="advice-card">
     <div class="advice-title">⚡ Best Practices for n8n Property Automations</div>
     <ul>
-      <li><strong>Separate Engine and Fuel Workbooks:</strong> Never point an automation workflow directly at a complex human-facing ledger. Merged cells, company headers, and summary rows will break JSON parses. Create a clean, machine-friendly "fuel" sheet with simple rows and headers.</li>
+      <li><strong>Separate Engine and Fuel Workbooks:</strong> Never point an automation workflow directly at a complex human facing ledger. Merged cells, company headers, and summary rows will break JSON parses. Create a clean, machine friendly "fuel" sheet with simple rows and headers.</li>
       <li><strong>Leverage "On Error → Continue" policy:</strong> Set this flag on the email dispatch node. If a single tenant’s email address is invalid, the workflow skips them, logs the error, and keeps going, ensuring the other 11 statements deliver successfully.</li>
       <li><strong>Provide clear mathematical justification:</strong> German BetrKV regulations mandate clear explanations. Always maintain a <strong>Cost Basis (BetrKV)</strong> reference: split water/sewage and waste by occupancy headcounts, and split property taxes, elevator, and insurance by unit floor area (qm).</li>
       <li><strong>Secure email sandboxes:</strong> During testing, use dummy email columns containing your own inbox addresses. Only insert the real tenant email addresses into the Google Sheet when the workflow has been fully validated and activated on schedule.</li>
@@ -413,7 +409,7 @@ tr:hover td{background:var(--surface2);}
 <!-- Page nav -->
 <div class="page-nav">
   <a class="btn-nav btn-back" href="project-20.html">← Project 20</a>
-  <span class="btn-nav disabled">Project 21 of 21 ✓</span>
+  <span class="btn-nav disabled">Last project ✓</span>
 </div>
 
 <script>

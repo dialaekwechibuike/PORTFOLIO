@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Supplier Lead Time Tracker   Chibuike Dialaekwe</title>
+<title>Supplier Lead Time Tracker | Chibuike Dialaekwe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -171,6 +171,12 @@ tr:hover td{background:rgba(0,229,255,.03);}
 footer{background:var(--bg2);border-top:1px solid var(--border);padding:24px;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1;}
 footer a{color:var(--cyan);text-decoration:none;}
 @media(max-width:768px){.charts-grid{grid-template-columns:1fr;}.psf-grid{grid-template-columns:1fr;}.kpi-grid{grid-template-columns:repeat(2,1fr);}.leader-grid{grid-template-columns:1fr 1fr;}.review-list{grid-template-columns:1fr;}nav .nav-right .nav-link{display:none;}}
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -178,7 +184,7 @@ footer a{color:var(--cyan);text-decoration:none;}
 <nav>
   <div class="nav-left">
     <div class="cd-avatar">CD</div>
-    <div><div class="nav-brand">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-brand">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </div>
   <div class="nav-right">
     <a href="index.html" class="nav-link">Projects</a>
@@ -187,15 +193,16 @@ footer a{color:var(--cyan);text-decoration:none;}
     <button class="theme-btn" id="themeToggle">☀️</button>
   </div>
 </nav>
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; <a href="index.html#projects">Projects</a> &rsaquo; Supplier Lead Time Tracker</div>
 
 <!-- HERO -->
 <div class="hero fade-up">
-  <div class="hero-badge"><span class="badge-dot"></span>🏆 IMPROVES ON TIME DELIVERY 25%</div>
+  <div class="hero-badge"><span class="badge-dot"></span>🏆 IMPROVES ON TIME DELIVERY 25% ON SAMPLE DATA</div>
   <h1>Supplier Lead Time<br /><span>Tracker</span></h1>
   <div class="hero-meta">
     <span class="tag tag-cat">🛒 Procurement</span>
-    <span class="tag tag-tool">SQL</span>
+    <span class="tag tag-tool">Web tool</span>
   </div>
   <p class="hero-problem">Purchasing teams have no historical visibility into supplier lead time accuracy, making supply planning unreliable. Promised lead times in contracts often differ significantly from actual delivery performance   and without a data model comparing the two, procurement teams can't quantify the gap, can't hold suppliers accountable, and can't build it into their safety stock calculations.</p>
 </div>
@@ -251,7 +258,7 @@ footer a{color:var(--cyan);text-decoration:none;}
     </div>
     <div class="chart-card">
       <div class="chart-title">Reliability Score Ranking</div>
-      <div class="chart-sub">Composite reliability score (0 100)   weighted on consistency, variance, and on time rate. Flagged at &lt;70</div>
+      <div class="chart-sub">Composite reliability score (0 to 100)   weighted on consistency, variance, and on time rate. Flagged at &lt;70</div>
       <div class="chart-wrap"><canvas id="reliabilityChart"></canvas></div>
     </div>
     <div class="chart-card">
@@ -303,9 +310,9 @@ footer a{color:var(--cyan);text-decoration:none;}
     <div class="psf-card solution">
       <div class="psf-header"><span class="psf-icon">🔵</span><span class="psf-label">▶ SOLUTION</span></div>
       <ul class="psf-list">
-        <li>SQL pipeline joining ERP purchase order headers with goods receipt records to build a <code style="font-family:'Space Mono',monospace;font-size:12px;background:var(--bg3);padding:1px 5px;border-radius:3px;">supplier_lead_time_fact</code> table with one row per PO line, capturing promised and actual lead times with full date arithmetic</li>
-        <li>Reliability score formula: weighted average of on time rate (50%), inverse of variance coefficient (30%), and trend direction (20%)   giving a single 0 100 score per supplier that updates monthly</li>
-        <li>Automated review flag triggered at &gt;20% variance on a rolling 90 day basis, with a supplier performance brief auto generated in Power BI for insertion into the quarterly review pack</li>
+        <li>Sample purchase orders and goods receipts combined into one row per PO line, with promised and actual lead times</li>
+        <li>Reliability score formula: weighted average of on time rate (50%), inverse of variance coefficient (30%), and trend direction (20%)   giving a single 0 to 100 score per supplier that updates monthly</li>
+        <li>Automated review flag triggered at &gt;20% variance on a rolling 90 day basis</li>
         <li>Lead time actuals fed back into the inventory planning model to replace contracted lead times   immediately improving safety stock accuracy for 14 suppliers with chronic overruns</li>
       </ul>
     </div>
@@ -351,13 +358,13 @@ footer a{color:var(--cyan);text-decoration:none;}
     <div class="advice-title">Supplier Lead Time Management   Key Recommendations</div>
     <ul class="advice-list">
       <li>Embed lead time reliability scores into your supplier KPI review process. A supplier consistently 5+ days late on a 14 day lead time is effectively doubling your safety stock requirement. Quantify this cost and present it in contract renegotiations   it makes the business case for penalty clauses or dual sourcing undeniable.</li>
-      <li>Replace contracted lead times with rolling actuals in your planning system. This single change, requiring nothing more than a SQL query on your ERP goods receipt data, can immediately improve safety stock accuracy by 20 40% for suppliers with chronic lead time variance.</li>
+      <li>Replace contracted lead times with rolling actuals in your planning system. This single change, based on your ERP goods receipt data, can immediately improve safety stock accuracy by 20 to 40% for suppliers with chronic lead time variance.</li>
       <li>Build a supplier lead time trend monitor, not just a snapshot. A supplier with a 15% variance today but a worsening trend over 3 months is a bigger risk than one with 20% variance on a stable or improving trajectory. Direction matters as much as current position.</li>
       <li>Make the data visible to suppliers, not just internal teams. When suppliers know their lead time reliability is being measured and scored monthly   and that the score feeds into sourcing decisions   behaviour changes. Transparency is the cheapest performance improvement tool in procurement.</li>
     </ul>
     <div class="takeaway">
       <div class="takeaway-label">// KEY TAKEAWAY</div>
-      <p>Supplier lead time reliability is one of the most undertracked metrics in supply chain. Every day of untracked variance is a day your safety stock model is working with wrong inputs   either over buffering (wasting working capital) or under buffering (risking stockouts). Building the SQL tracker costs one sprint. The compounding benefit to planning accuracy, working capital, and supplier accountability continues indefinitely.</p>
+      <p>Supplier lead time reliability is one of the most undertracked metrics in supply chain. Every day of untracked variance is a day your safety stock model is working with wrong inputs   either over buffering (wasting working capital) or under buffering (risking stockouts). The compounding benefit to planning accuracy, working capital, and supplier accountability continues indefinitely.</p>
     </div>
   </div>
 </div>
@@ -367,7 +374,7 @@ footer a{color:var(--cyan);text-decoration:none;}
   <a href="project-12.html" class="btn-next">Next: Carbon Footprint Logistics →</a>
 </div>
 <footer>
-  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank">LinkedIn</a></span>
+  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank">LinkedIn</a></span>
 </footer>
 
 <script>
@@ -395,18 +402,18 @@ document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
    DATA
 ================================================================ */
 const SUPPLIERS = [
-  { name: 'Bosch GmbH', cat: 'Electronics', country: 'Germany', basePromised: 14, variance: 3.2, trend: -0.1 },
-  { name: 'BASF SE', cat: 'Chemicals', country: 'Germany', basePromised: 21, variance: 1.8, trend: 0.05 },
-  { name: 'Smurfit Kappa', cat: 'Packaging', country: 'Ireland', basePromised: 10, variance: 2.1, trend: 0.0 },
-  { name: 'Infineon Tech.', cat: 'Electronics', country: 'Germany', basePromised: 18, variance: 5.8, trend: 0.3 },
-  { name: 'Henkel AG', cat: 'Chemicals', country: 'Germany', basePromised: 12, variance: 1.2, trend: -0.2 },
-  { name: 'DS Smith', cat: 'Packaging', country: 'UK', basePromised: 9, variance: 1.5, trend: -0.1 },
-  { name: 'Covestro AG', cat: 'Raw Materials', country: 'Germany', basePromised: 25, variance: 4.4, trend: 0.2 },
-  { name: 'DB Cargo', cat: 'Logistics', country: 'Germany', basePromised: 3, variance: 0.9, trend: -0.3 },
-  { name: 'Siemens AG', cat: 'Electronics', country: 'Germany', basePromised: 22, variance: 6.1, trend: 0.4 },
-  { name: 'Neste Corp', cat: 'Chemicals', country: 'Finland', basePromised: 16, variance: 2.6, trend: 0.1 },
-  { name: 'Mondi Group', cat: 'Packaging', country: 'Austria', basePromised: 11, variance: 1.9, trend: 0.0 },
-  { name: 'ArcelorMittal', cat: 'Raw Materials', country: 'Luxembourg', basePromised: 30, variance: 7.2, trend: 0.5 }
+  { name: 'Supplier A', cat: 'Electronics', country: 'Germany', basePromised: 14, variance: 3.2, trend: -0.1 },
+  { name: 'Supplier B', cat: 'Chemicals', country: 'Germany', basePromised: 21, variance: 1.8, trend: 0.05 },
+  { name: 'Supplier C', cat: 'Packaging', country: 'Ireland', basePromised: 10, variance: 2.1, trend: 0.0 },
+  { name: 'Supplier D', cat: 'Electronics', country: 'Germany', basePromised: 18, variance: 5.8, trend: 0.3 },
+  { name: 'Supplier E', cat: 'Chemicals', country: 'Germany', basePromised: 12, variance: 1.2, trend: -0.2 },
+  { name: 'Supplier F', cat: 'Packaging', country: 'UK', basePromised: 9, variance: 1.5, trend: -0.1 },
+  { name: 'Supplier G', cat: 'Raw Materials', country: 'Germany', basePromised: 25, variance: 4.4, trend: 0.2 },
+  { name: 'Supplier H', cat: 'Logistics', country: 'Germany', basePromised: 3, variance: 0.9, trend: -0.3 },
+  { name: 'Supplier I', cat: 'Electronics', country: 'Germany', basePromised: 22, variance: 6.1, trend: 0.4 },
+  { name: 'Supplier J', cat: 'Chemicals', country: 'Finland', basePromised: 16, variance: 2.6, trend: 0.1 },
+  { name: 'Supplier K', cat: 'Packaging', country: 'Austria', basePromised: 11, variance: 1.9, trend: 0.0 },
+  { name: 'Supplier L', cat: 'Raw Materials', country: 'Luxembourg', basePromised: 30, variance: 7.2, trend: 0.5 }
 ];
 const CATEGORIES = ['Electronics','Packaging','Raw Materials','Chemicals','Logistics'];
 const CAT_COLORS_MAP = {

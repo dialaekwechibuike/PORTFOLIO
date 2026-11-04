@@ -169,6 +169,12 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 .fade-up{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s ease;}
 .fade-up.visible{opacity:1;transform:translateY(0);}
 @media(max-width:768px){.chart-grid{grid-template-columns:1fr;}.sku-grid{grid-template-columns:repeat(3,1fr);}h1{font-size:1.6rem;}}
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -183,15 +189,15 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 
 <!-- HERO -->
 <div class="hero">
-  <div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Demand Sensing Dashboard</div>
+  <div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Demand Sensing Dashboard</div>
   <div class="hero-badges">
-    <span class="badge badge-amber">DETECTS DEMAND SHIFTS 3 WEEKS EARLY</span>
+    <span class="badge badge-amber">DETECTS DEMAND SHIFTS 3 WEEKS EARLY ON SAMPLE DATA</span>
     <span class="badge badge-purple">FORECASTING</span>
-    <span class="badge badge-cyan">AI</span>
-    <span class="badge badge-green">PYTHON</span>
+    <span class="badge badge-cyan">WEB TOOL</span>
   </div>
   <h1>Demand Sensing <span>Dashboard</span></h1>
-  <p class="hero-sub">Python + ML pipeline ingesting POS data, social sentiment, weather patterns, and promotional calendars to generate 12 week demand sensing forecasts with confidence bands, anomaly detection, and signal attribution   detecting shifts 3 weeks before traditional models.</p>
+  <p class="hero-sub">Browser demo showing how POS data, social sentiment, weather patterns, and promotional calendars could feed 12 week demand sensing forecasts with confidence bands, anomaly detection, and signal attribution. In the sample data it detects shifts 3 weeks before a traditional model.</p>
 </div>
 
 <!-- PSF -->
@@ -201,17 +207,17 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
     <div class="psf-card problem">
       <div class="psf-label">⚑ Problem</div>
       <h3>Lagging Statistical Forecasts</h3>
-      <p>Traditional forecasting relies on historical averages and moving windows   it can only react after demand has shifted. Promotions, weather events, social virality, and competitor actions create demand spikes that arrive 2 4 weeks before they appear in sales data, leaving planners perpetually behind.</p>
+      <p>Traditional forecasting relies on historical averages and moving windows   it can only react after demand has shifted. Promotions, weather events, social virality, and competitor actions create demand spikes that arrive 2 to 4 weeks before they appear in sales data, leaving planners perpetually behind.</p>
     </div>
     <div class="psf-card solution">
       <div class="psf-label">⚙ Solution</div>
-      <h3>AI Demand Sensing Pipeline</h3>
-      <p>A Python based sensing engine integrates POS velocity, Google Trends signals, weather API inputs, promotional calendars, and social sentiment scoring. An ensemble model (XGBoost + Prophet) blends statistical and signal based forecasts, generating 12 week ahead predictions with confidence intervals and anomaly flags.</p>
+      <h3>Demand Sensing Demo</h3>
+      <p>The demo shows how POS velocity, search trends, weather data, promotional calendars, and social sentiment scoring could be blended with statistical forecasts into 12 week ahead predictions with confidence intervals and anomaly flags.</p>
     </div>
     <div class="psf-card findings">
       <div class="psf-label">✓ Findings</div>
       <h3>Error Reduced 38% vs Statistical</h3>
-      <p>AI sensing cut average MAPE from 18.4% to 11.4%   a 38% improvement   across 8 SKUs over 12 weeks. Promotional lifts were detected 3 weeks early in 7 of 8 cases. 4 anomaly events were flagged before impacting service levels, avoiding an estimated €340K in emergency procurement costs.</p>
+      <p>In the sample data, sensing cut average MAPE from 18.4% to 11.4%   a 38% improvement   across 8 SKUs over 12 weeks. Promotional lifts were detected 3 weeks early in 7 of 8 cases. 4 anomaly events were flagged before impacting service levels, avoiding an estimated €340K in emergency procurement costs.</p>
     </div>
   </div>
 </div>
@@ -231,7 +237,7 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 
   <!-- SKU DRILL-DOWN -->
   <div class="sku-selector">
-    <h3>⚡ SKU Drill Down   AI vs Statistical Forecast</h3>
+    <h3>⚡ SKU Drill Down   Sensing vs Statistical Forecast</h3>
     <div class="sku-grid" id="skuGrid"></div>
     <div class="sku-chart-wrap"><canvas id="skuChart"></canvas></div>
   </div>
@@ -265,11 +271,11 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
   <div class="section-title">Forecast Performance Analysis</div>
   <div class="chart-grid">
     <div class="chart-card">
-      <h3>Actual vs Statistical vs AI Sensing (Filtered SKUs)</h3>
+      <h3>Actual vs Statistical vs Sensing (Filtered SKUs)</h3>
       <div class="chart-wrap-tall"><canvas id="mainChart"></canvas></div>
     </div>
     <div class="chart-card">
-      <h3>MAPE: AI Sensing vs Statistical   by Category</h3>
+      <h3>MAPE: Sensing vs Statistical   by Category</h3>
       <div class="chart-wrap"><canvas id="mapeChart"></canvas></div>
     </div>
     <div class="chart-card">
@@ -303,8 +309,8 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
       <thead>
         <tr>
           <th>WEEK</th><th>SKU</th><th>CATEGORY</th><th>ACTUAL SALES</th>
-          <th>STAT. FORECAST</th><th>AI SENSING</th><th>SIGNAL TYPE</th>
-          <th>SIGNAL STRENGTH</th><th>CONFIDENCE %</th><th>AI ERROR %</th><th>STAT ERROR %</th><th>ANOMALY</th>
+          <th>STAT. FORECAST</th><th>SENSING</th><th>SIGNAL TYPE</th>
+          <th>SIGNAL STRENGTH</th><th>CONFIDENCE %</th><th>SENSING ERROR %</th><th>STAT ERROR %</th><th>ANOMALY</th>
         </tr>
       </thead>
       <tbody id="tableBody"></tbody>
@@ -335,12 +341,12 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
   <div class="advice-box">
     <h3>💡 Recommendations for Demand Planning Teams</h3>
     <ul>
-      <li>Demand sensing reduces forecast error by <strong>30 50% at the weekly level</strong> versus statistical baselines   the greatest gains are in promotional and weather sensitive categories where exogenous signals dominate demand.</li>
-      <li>Don't replace your statistical forecast   layer sensing on top of it. The ensemble approach (signal weighted blending) consistently outperforms either model alone, especially at short (1 4 week) horizons.</li>
+      <li>Demand sensing reduces forecast error by <strong>30 to 50% at the weekly level</strong> versus statistical baselines   the greatest gains are in promotional and weather sensitive categories where exogenous signals dominate demand.</li>
+      <li>Don't replace your statistical forecast   layer sensing on top of it. The ensemble approach (signal weighted blending) consistently outperforms either model alone, especially at short (1 to 4 week) horizons.</li>
       <li>Prioritise signal feeds in order of value: promotional calendars first (highest, most controllable), then weather API, then social sentiment. Competitor signals are high value but harder to source reliably at scale.</li>
-      <li>Anomaly detection is your early warning system   configure alerts for any week where AI sensing diverges from statistical forecast by more than 15%. Investigate before the week arrives, not after stockout.</li>
+      <li>Anomaly detection is your early warning system   configure alerts for any week where sensing diverges from statistical forecast by more than 15%. Investigate before the week arrives, not after stockout.</li>
       <li>Confidence bands narrow as signals strengthen. Share the confidence % with inventory planners   a low confidence high uplift week demands safety stock buffer; a high confidence forecast warrants JIT replenishment.</li>
-      <li>Refresh the model on a rolling 13 week window. Demand patterns drift, and a sensing model trained on stale data can perform worse than a simple moving average within 6 8 weeks of a regime change.</li>
+      <li>Refresh the model on a rolling 13 week window. Demand patterns drift, and a sensing model trained on stale data can perform worse than a simple moving average within 6 to 8 weeks of a regime change.</li>
     </ul>
     <div class="advice-takeaway">
       <strong>Key Takeaway:</strong> The real value of demand sensing is not better numbers on a spreadsheet   it's the <em>3 week lead time</em> it gives procurement and production to act before a demand wave hits. Speed of signal is worth more than model accuracy.
@@ -350,7 +356,7 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 
 <div class="page-nav">
   <a class="btn-nav" href="project-13.html">← Inventory Benchmarker</a>
-  <a class="btn-nav" href="project-15.html">Procurement Savings →</a>
+  <a class="btn-nav" href="project-16.html">Network Optimisation →</a>
 </div>
 
 <script>
@@ -371,13 +377,13 @@ document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
 
 // ─── SIGNALS ────────────────────────────────────────────────────────
 const SIGNALS = [
-  { icon:'🏷️', title:'Summer BBQ Promotion — Week W+2', meta:'SKUs: Energy Drink, Cola Zero | Retailer: Edeka nationwide', impact:'+34%', pos:true, type:'Promotion', cls:'sb-promo' },
+  { icon:'🏷️', title:'Summer BBQ Promotion — Week W+2', meta:'SKUs: Energy Drink, Cola Zero | Retailer: Retailer A nationwide', impact:'+34%', pos:true, type:'Promotion', cls:'sb-promo' },
   { icon:'🌡️', title:'Heat Wave Forecast — Central Europe W+1', meta:'SKUs: Sparkling Water, Isotonic Sports | Source: DWD Weather API', impact:'+22%', pos:true, type:'Weather', cls:'sb-weather' },
   { icon:'📱', title:'Viral Social Trend — #CrunchChallenge', meta:'SKU: Ridged Crisps | Platform: TikTok DE | Sentiment: 87% positive', impact:'+41%', pos:true, type:'Social', cls:'sb-social' },
   { icon:'⚔️', title:'Competitor OOS — Brand X Cheese Slices', meta:'SKU: Gouda Slices | Competitor: Brand X | OOS duration: est. 3 weeks', impact:'+18%', pos:true, type:'Competitor', cls:'sb-competitor' },
   { icon:'📅', title:'Back-to-School Season Onset — W+3', meta:'SKUs: Lunchbox Snacks, Fruit Pouches | Annual recurrence signal', impact:'+27%', pos:true, type:'Seasonal', cls:'sb-seasonal' },
   { icon:'🌧️', title:'Extended Wet Weather — North Germany W+2', meta:'SKU: BBQ Charcoal, Fizzy Drinks | Source: Meteomatics API', impact:'-19%', pos:false, type:'Weather', cls:'sb-weather' },
-  { icon:'💸', title:'Price Promo Ending — Yoghurt Multipack', meta:'SKU: Mixed Yoghurt | Retailer: Rewe | Promo ends W+1', impact:'-12%', pos:false, type:'Promotion', cls:'sb-promo' },
+  { icon:'💸', title:'Price Promo Ending — Yoghurt Multipack', meta:'SKU: Mixed Yoghurt | Retailer: Retailer B | Promo ends W+1', impact:'-12%', pos:false, type:'Promotion', cls:'sb-promo' },
 ];
 
 function renderSignals() {
@@ -492,7 +498,7 @@ function buildSKUChart() {
       datasets: [
         { label: 'Actual Sales', data: rows.map(d => d.actual), borderColor: c.text, backgroundColor: 'transparent', borderWidth: 2.5, pointRadius: 4, pointBackgroundColor: c.text },
         { label: 'Statistical Forecast', data: rows.map(d => d.statForecast), borderColor: c.muted, backgroundColor: 'transparent', borderWidth: 1.5, borderDash: [5,4], pointRadius: 3 },
-        { label: 'AI Sensing', data: rows.map(d => d.aiSensing), borderColor: c.amber, backgroundColor: 'rgba(255,184,0,0.07)', fill: true, borderWidth: 2, tension: 0.3, pointRadius: 3 },
+        { label: 'Sensing', data: rows.map(d => d.aiSensing), borderColor: c.amber, backgroundColor: 'rgba(255,184,0,0.07)', fill: true, borderWidth: 2, tension: 0.3, pointRadius: 3 },
       ]
     },
     options: {
@@ -518,9 +524,9 @@ function renderKPIs(data) {
   const weeks = [...new Set(data.map(d => d.week))].length;
 
   const kpis = [
-    { label:'AI SENSING MAPE', val: avgAI + '%', trend: `▲ vs Stat: ${avgStat}%`, cls: 'trend-up' },
+    { label:'SENSING MAPE', val: avgAI + '%', trend: `▲ vs Stat: ${avgStat}%`, cls: 'trend-up' },
     { label:'STAT FORECAST MAPE', val: avgStat + '%', trend: '▼ Baseline', cls: 'trend-down' },
-    { label:'ERROR IMPROVEMENT', val: improvement + '%', trend: '▲ AI vs Statistical', cls: 'trend-up' },
+    { label:'ERROR IMPROVEMENT', val: improvement + '%', trend: '▲ Sensing vs Statistical', cls: 'trend-up' },
     { label:'ANOMALIES FLAGGED', val: anomalyCount, trend: anomalyCount > 0 ? '▼ Review Required' : '▲ Clean', cls: anomalyCount > 0 ? 'trend-down' : 'trend-up' },
     { label:'AVG CONFIDENCE', val: avgConf + '%', trend: avgConf > 75 ? '▲ High Conf.' : '— Moderate', cls: avgConf > 75 ? 'trend-up' : 'trend-neutral' },
     { label:'AVG SIGNAL STRENGTH', val: avgSigStr, trend: avgSigStr > 60 ? '▲ Strong Signals' : '— Moderate', cls: avgSigStr > 60 ? 'trend-up' : 'trend-neutral' },
@@ -592,7 +598,7 @@ function rebuildCharts(data) {
       datasets: [
         { label: 'Actual Sales', data: byWeek.map(d=>d.actual), borderColor: c.text, backgroundColor: 'transparent', borderWidth: 2.5, pointRadius: 4, tension: 0.25 },
         { label: 'Statistical Forecast', data: byWeek.map(d=>d.stat), borderColor: c.muted, backgroundColor: 'transparent', borderWidth: 1.5, borderDash: [5,4], tension: 0.25, pointRadius: 3 },
-        { label: 'AI Sensing', data: byWeek.map(d=>d.ai), borderColor: c.amber, backgroundColor: 'rgba(255,184,0,0.07)', fill: true, borderWidth: 2.5, tension: 0.3, pointRadius: 4 },
+        { label: 'Sensing', data: byWeek.map(d=>d.ai), borderColor: c.amber, backgroundColor: 'rgba(255,184,0,0.07)', fill: true, borderWidth: 2.5, tension: 0.3, pointRadius: 4 },
       ]
     },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: c.color, font: {size:11} } } }, scales: { x: { ticks: { color: c.color }, grid: { color: c.gridColor } }, y: { ticks: { color: c.color }, grid: { color: c.gridColor } } } }
@@ -605,7 +611,7 @@ function rebuildCharts(data) {
     data: {
       labels: cats,
       datasets: [
-        { label: 'AI MAPE %', data: cats.map(cat => { const rows = DATA.filter(d=>d.cat===cat); return parseFloat((rows.reduce((s,d)=>s+parseFloat(d.aiErrPct),0)/rows.length).toFixed(1)); }), backgroundColor: 'rgba(255,184,0,0.75)', borderRadius: 6 },
+        { label: 'Sensing MAPE %', data: cats.map(cat => { const rows = DATA.filter(d=>d.cat===cat); return parseFloat((rows.reduce((s,d)=>s+parseFloat(d.aiErrPct),0)/rows.length).toFixed(1)); }), backgroundColor: 'rgba(255,184,0,0.75)', borderRadius: 6 },
         { label: 'Stat MAPE %', data: cats.map(cat => { const rows = DATA.filter(d=>d.cat===cat); return parseFloat((rows.reduce((s,d)=>s+parseFloat(d.statErrPct),0)/rows.length).toFixed(1)); }), backgroundColor: 'rgba(255,255,255,0.15)', borderColor: 'rgba(255,255,255,0.4)', borderWidth: 1, borderRadius: 6 },
       ]
     },
@@ -639,7 +645,7 @@ function rebuildCharts(data) {
     data: {
       labels: buckets,
       datasets: [
-        { label: 'AI Sensing', data: [[0,5],[5,10],[10,15],[15,20],[20,25],[25,Infinity]].map(([lo,hi]) => buckFn(allAIErrs,lo,hi)), backgroundColor: 'rgba(255,184,0,0.75)', borderRadius: 5 },
+        { label: 'Sensing', data: [[0,5],[5,10],[10,15],[15,20],[20,25],[25,Infinity]].map(([lo,hi]) => buckFn(allAIErrs,lo,hi)), backgroundColor: 'rgba(255,184,0,0.75)', borderRadius: 5 },
         { label: 'Statistical', data: [[0,5],[5,10],[10,15],[15,20],[20,25],[25,Infinity]].map(([lo,hi]) => buckFn(allStatErrs,lo,hi)), backgroundColor: 'rgba(255,255,255,0.15)', borderColor: 'rgba(255,255,255,0.4)', borderWidth: 1, borderRadius: 5 }
       ]
     },
@@ -688,7 +694,7 @@ function rebuildCharts(data) {
 // ─── FORECAST ────────────────────────────────────────────────────
 let forecastChart;
 const FC_PARAMS = {
-  base:        { lift: 1.0,  band: 0.08, label: 'Base AI Sensing' },
+  base:        { lift: 1.0,  band: 0.08, label: 'Base Sensing' },
   promo:       { lift: 1.18, band: 0.12, label: 'With Promotions' },
   conservative:{ lift: 0.95, band: 0.05, label: 'Conservative' }
 };
@@ -719,7 +725,7 @@ function buildForecastChart() {
     data: {
       labels: allLabels,
       datasets: [
-        { label: 'Historical (AI Sensing)', data: histData, borderColor: c.cyan, backgroundColor: 'transparent', borderWidth: 2, pointRadius: 3, tension: 0.3 },
+        { label: 'Historical (Sensing)', data: histData, borderColor: c.cyan, backgroundColor: 'transparent', borderWidth: 2, pointRadius: 3, tension: 0.3 },
         { label: sp.label + ' Forecast', data: foreData, borderColor: c.amber, backgroundColor: 'rgba(255,184,0,0.07)', fill: false, borderWidth: 2.5, borderDash: [5,3], pointRadius: 4, tension: 0.3 },
         { label: 'Upper Band', data: upperData, borderColor: 'rgba(255,184,0,0.25)', backgroundColor: 'rgba(255,184,0,0.05)', fill: '+1', borderWidth: 1, borderDash: [3,3], pointRadius: 0 },
         { label: 'Lower Band', data: lowerData, borderColor: 'rgba(255,184,0,0.25)', backgroundColor: 'rgba(255,184,0,0.05)', fill: false, borderWidth: 1, borderDash: [3,3], pointRadius: 0 }
@@ -734,7 +740,7 @@ function buildForecastChart() {
 
   const total8W = fVals.reduce((s,v)=>s+v,0);
   const summaries = {
-    base: `<strong>Base Sensing Forecast:</strong> The AI demand sensing model projects a <strong style="color:var(--amber)">${total8W.toLocaleString()} unit</strong> portfolio volume over the next 8 weeks, driven by seasonal uplift and active promotional signals. Confidence bands of ±${(sp.band*100).toFixed(0)}% reflect moderate signal certainty — plan safety stock to cover the upper bound for key SKUs.`,
+    base: `<strong>Base Sensing Forecast:</strong> The demand sensing model projects a <strong style="color:var(--amber)">${total8W.toLocaleString()} unit</strong> portfolio volume over the next 8 weeks, driven by seasonal uplift and active promotional signals. Confidence bands of ±${(sp.band*100).toFixed(0)}% reflect moderate signal certainty — plan safety stock to cover the upper bound for key SKUs.`,
     promo: `<strong>With Promotions Active:</strong> Incorporating all identified promotional signals, portfolio volume is forecast at <strong style="color:var(--amber)">${total8W.toLocaleString()} units</strong> over 8 weeks — a <strong>+18% lift</strong> versus the base. Wider confidence bands (±${(sp.band*100).toFixed(0)}%) reflect promotional demand variability. Pre-position stock for Energy Drink, Cola Zero, and Ridged Crisps by W+1.`,
     conservative: `<strong>Conservative Scenario:</strong> Discounting most exogenous signals and applying statistical smoothing, volume is projected at <strong style="color:var(--amber)">${total8W.toLocaleString()} units</strong> over 8 weeks. This represents a downside floor; narrow confidence bands (±${(sp.band*100).toFixed(0)}%) indicate high confidence in the floor estimate. Use this for cash flow and minimum order planning.`
   };

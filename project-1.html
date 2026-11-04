@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LogiRisk   Supply Chain Risk Monitor | Chibuike Dialaekwe</title>
-<meta name="description" content="AI-powered supply chain risk monitoring dashboard. Scores shipment lanes by risk level and flags emerging disruptions 48–72 hours early.">
+<title>LogiRisk | Supply Chain Risk Monitor | Chibuike Dialaekwe</title>
+<meta name="description" content="Supply chain risk monitoring dashboard. Scores shipment lanes by risk level and flags emerging disruptions 48 to 72 hours early.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -261,7 +261,7 @@ tbody td { padding:10px 14px; color:var(--text); vertical-align:middle; }
     <div class="nav-avatar">CD</div>
     <div>
       <div class="nav-name">Chibuike Dialaekwe</div>
-      <div class="nav-tag">// supply chain</div>
+      <div class="nav-tag">// ai automation</div>
     </div>
   </a>
   <ul class="nav-links">
@@ -273,6 +273,7 @@ tbody td { padding:10px 14px; color:var(--text); vertical-align:middle; }
 </nav>
 
 <!-- BREADCRUMB -->
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb">
   <a href="index.html">Home</a>
   <span>/</span>
@@ -289,12 +290,11 @@ tbody td { padding:10px 14px; color:var(--text); vertical-align:middle; }
     <h1 class="project-title">🔴 LogiRisk  <br><span>Supply Chain Risk Monitor</span></h1>
     <div class="project-meta">
       <span class="meta-tag meta-cat">🚚 Logistics</span>
-      <span class="meta-tag meta-tool">AI / Automation</span>
-      <span class="meta-tag meta-tool">Power BI</span>
+      <span class="meta-tag meta-tool">Web tool</span>
       <span class="meta-tag meta-tool">Kaggle Datasets</span>
     </div>
     <p class="project-summary">
-      AI powered dashboard that scores every shipment lane by risk level and flags emerging disruptions 48 72 hours before they escalate   turning reactive firefighting into proactive supply chain management.
+      Browser dashboard that scores every shipment lane by risk level and flags emerging disruptions 48 to 72 hours before they escalate   turning reactive firefighting into proactive supply chain management.
     </p>
   </div>
 
@@ -362,10 +362,10 @@ tbody td { padding:10px 14px; color:var(--text); vertical-align:middle; }
     <div class="panel-card panel-solution">
       <div class="panel-header ph-cyan">▶ Solution</div>
       <ul>
-        <li>AI pipeline extracts standard operating procedures from historical logistics disruption data using pattern recognition across 1,247 shipment records.</li>
-        <li>Each shipment lane is scored 0 100 for risk based on delay frequency, carrier reliability, port congestion index, and disruption type weight.</li>
-        <li>Automated alert fires when a lane's rolling 7 day risk score exceeds threshold   48 72 hours before disruption typically escalates.</li>
-        <li>Power BI dashboard provides drill down by lane, carrier, port, and disruption type with interactive scenario modelling.</li>
+        <li>The demo shows standard operating procedures drawn from 1,247 sample shipment records.</li>
+        <li>Each shipment lane is scored 0 to 100 for risk based on delay frequency, carrier reliability, port congestion index, and disruption type weight.</li>
+        <li>Automated alert fires when a lane's rolling 7 day risk score exceeds threshold   48 to 72 hours before disruption typically escalates.</li>
+        <li>Browser dashboard provides drill down by lane, carrier, port, and disruption type with interactive scenario modelling.</li>
       </ul>
     </div>
     <div class="panel-card panel-findings">
@@ -435,8 +435,8 @@ tbody td { padding:10px 14px; color:var(--text); vertical-align:middle; }
     <div class="advice-card">
       <div class="advice-title">💡 Practical Recommendations</div>
       <ul>
-        <li>Invest in predictive risk monitoring rather than reactive firefighting. Even a basic delay scoring model built on 12 months of historical shipment data can reduce operational disruption costs by 25 40% within the first year of deployment.</li>
-        <li>Consolidate your shipment tracking data into a single SQL table before attempting risk analytics. Fragmented carrier portals are the #1 barrier to building effective early warning systems   the analysis is straightforward once the data is unified.</li>
+        <li>Invest in predictive risk monitoring rather than reactive firefighting. Even a basic delay scoring model built on 12 months of historical shipment data can reduce operational disruption costs by 25 to 40% within the first year of deployment.</li>
+        <li>Consolidate your shipment tracking data into a single table before attempting risk analytics. Fragmented carrier portals are the #1 barrier to building effective early warning systems   the analysis is straightforward once the data is unified.</li>
         <li>Weight your risk score model heavily on carrier on time performance (40%) and port congestion index (30%). These two variables alone explain approximately 68% of delay variance in standard logistics datasets.</li>
         <li>Build a "tier 1 lane" list   your top 10 lanes by shipment volume or revenue impact   and monitor these daily. Automated alerts on tier 1 lanes deliver the highest ROI at the lowest implementation cost.</li>
       </ul>
@@ -598,7 +598,7 @@ function setScenario(s, btn) {
 }
 
 /* ─── TABLE DATA ─── */
-const carriers = ['Maersk','MSC','Hapag-Lloyd','CMA CGM','Evergreen','ONE','Yang Ming','Cosco'];
+const carriers = ['Ocean Line A','Ocean Line B','Ocean Line C','Ocean Line D','Ocean Line E','Ocean Line F','Ocean Line G','Ocean Line H'];
 const origins = ['Hamburg','Rotterdam','Bremerhaven','Antwerp','Le Havre','Felixstowe','Gdansk','Bremen'];
 const destinations = ['Shanghai','Ningbo','Singapore','Dubai','New York','Los Angeles','Santos','Durban'];
 const disruptions = ['Port Congestion','Carrier Delay','Weather','Customs Hold','Documentation Error','Equipment Shortage','Labour Strike','None'];

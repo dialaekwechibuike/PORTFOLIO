@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Carbon Footprint in Logistics   Chibuike Dialaekwe</title>
+<title>Carbon Footprint in Logistics | Chibuike Dialaekwe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -191,6 +191,12 @@ tr:hover td{background:rgba(0,255,136,.02);}
 footer{background:var(--bg2);border-top:1px solid var(--border);padding:24px;text-align:center;font-size:13px;color:var(--muted);position:relative;z-index:1;}
 footer a{color:var(--green);text-decoration:none;}
 @media(max-width:768px){.charts-grid{grid-template-columns:1fr;}.psf-grid{grid-template-columns:1fr;}.kpi-grid{grid-template-columns:repeat(2,1fr);}.modal-grid{grid-template-columns:1fr 1fr;}.calc-grid{grid-template-columns:1fr 1fr;}nav .nav-right .nav-link{display:none;}}
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -198,7 +204,7 @@ footer a{color:var(--green);text-decoration:none;}
 <nav>
   <div class="nav-left">
     <div class="cd-avatar">CD</div>
-    <div><div class="nav-brand">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-brand">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </div>
   <div class="nav-right">
     <a href="index.html" class="nav-link">Projects</a>
@@ -207,6 +213,7 @@ footer a{color:var(--green);text-decoration:none;}
     <button class="theme-btn" id="themeToggle">☀️</button>
   </div>
 </nav>
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; <a href="index.html#projects">Projects</a> &rsaquo; Carbon Footprint in Logistics</div>
 
 <!-- HERO -->
@@ -215,7 +222,7 @@ footer a{color:var(--green);text-decoration:none;}
   <h1>Carbon Footprint<br />in <span>Logistics</span></h1>
   <div class="hero-meta">
     <span class="tag tag-cat">🚚 Logistics</span>
-    <span class="tag tag-tool">Python</span>
+    <span class="tag tag-tool">Web tool</span>
   </div>
   <p class="hero-problem">EU CSRD and supply chain due diligence regulations increasingly require logistics operators to report Scope 3 emissions   but emissions data is fragmented across carriers, calculated inconsistently, and never aggregated into an auditable dataset. By 2027, mid market firms face mandatory disclosure. The companies building their data infrastructure now will avoid the compliance scramble coming for everyone else.</p>
 </div>
@@ -354,7 +361,7 @@ footer a{color:var(--green);text-decoration:none;}
       <div class="psf-header"><span class="psf-icon">🔴</span><span class="psf-label">▶ PROBLEM</span></div>
       <ul class="psf-list">
         <li>No unified CO₂e dataset existed across the logistics network   each carrier provided emissions in different units with inconsistent methodology, making totals non comparable and non auditable for CSRD disclosure</li>
-        <li>Air freight emissions were systematically underreported by carrier supplied figures that excluded radiative forcing multipliers required by GLEC Framework   understating the true climate impact by 2 3×</li>
+        <li>Air freight emissions were systematically underreported by carrier supplied figures that excluded radiative forcing multipliers required by GLEC Framework   understating the true climate impact by 2 to 3×</li>
         <li>No modal shift analysis had ever been conducted   procurement teams had no visibility into how much CO₂e could be avoided by switching specific lanes from air to road or sea freight</li>
         <li>Finance teams were unable to quantify carbon costs in total cost of shipment calculations, making it impossible to include emissions in supplier or mode selection decisions</li>
       </ul>
@@ -362,7 +369,7 @@ footer a{color:var(--green);text-decoration:none;}
     <div class="psf-card solution">
       <div class="psf-header"><span class="psf-icon">🔵</span><span class="psf-label">▶ SOLUTION</span></div>
       <ul class="psf-list">
-        <li>Python pipeline applying GLEC Framework emission factors per transport mode: Road HGV 62g CO₂e/tkm, Sea Container 8g, Air Freight 500g, Rail Electrified 28g   all adjusted for load factor using the formula: <code style="font-family:'Space Mono',monospace;font-size:12px;background:var(--bg3);padding:1px 5px;border-radius:3px;">CO₂e = weight × distance × EF × (1 / load_factor)</code></li>
+        <li>Demo applying GLEC Framework emission factors per transport mode: Road HGV 62g CO₂e/tkm, Sea Container 8g, Air Freight 500g, Rail Electrified 28g   all adjusted for load factor using the formula: <code style="font-family:'Space Mono',monospace;font-size:12px;background:var(--bg3);padding:1px 5px;border-radius:3px;">CO₂e = weight × distance × EF × (1 / load_factor)</code></li>
         <li>Modal shift analyser: for every air shipment, calculates the CO₂e under the next best modal alternative (road or sea) and flags shipments where modal shift saves &gt;50% emissions without sacrificing delivery lead time</li>
         <li>Monthly Scope 3 emissions report auto generated in line with CSRD Category 4 (Upstream Transportation) disclosure requirements   ready for sustainability audit submission</li>
         <li>Carbon cost monetisation: applies EU ETS carbon price (€65/tonne CO₂e) to every shipment, making emissions visible as a financial line item in logistics cost reporting</li>
@@ -406,8 +413,8 @@ footer a{color:var(--green);text-decoration:none;}
     <div class="advice-title">Logistics Decarbonisation   Key Recommendations</div>
     <ul class="advice-list">
       <li>Start Scope 3 emissions tracking now   even with estimated data   before regulators require audited figures. Companies that build the data infrastructure early will avoid the compliance scramble coming for mid market firms by 2027. An estimated dataset built on GLEC Framework is a credible starting point for any CSRD audit.</li>
-      <li>Air freight is almost always the dominant source of logistics emissions despite being a minority of shipment volume. Before investing in carrier sustainability programmes or green premiums, conduct a modal shift analysis first. In most supply chains, 30 50% of air shipments can move to road or sea without material service impact.</li>
-      <li>Monetise carbon in your total cost of shipment calculation. At EU ETS prices of €65 90/tonne CO₂e, a 1,000kg air shipment over 5,000km costs an additional €32 45 in carbon beyond freight rates. This makes the ROI of modal shift and load factor improvement immediately visible to finance teams who control the logistics budget.</li>
+      <li>Air freight is almost always the dominant source of logistics emissions despite being a minority of shipment volume. Before investing in carrier sustainability programmes or green premiums, conduct a modal shift analysis first. In most supply chains, 30 to 50% of air shipments can move to road or sea without material service impact.</li>
+      <li>Monetise carbon in your total cost of shipment calculation. At EU ETS prices of €65 to €90/tonne CO₂e, a 1,000kg air shipment over 5,000km costs an additional €32 to €45 in carbon beyond freight rates. This makes the ROI of modal shift and load factor improvement immediately visible to finance teams who control the logistics budget.</li>
       <li>Apply GLEC Framework emission factors consistently, not carrier supplied figures. Carriers almost always understate emissions by excluding radiative forcing (for air) or using unrepresentative fleet averages. Using GLEC factors ensures your disclosures are defensible, comparable year on year, and consistent with what regulators and investors increasingly expect.</li>
     </ul>
     <div class="takeaway">
@@ -422,7 +429,7 @@ footer a{color:var(--green);text-decoration:none;}
   <a href="project-13.html" class="btn-next">Next: Inventory Turnover Benchmarker →</a>
 </div>
 <footer>
-  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank">LinkedIn</a></span>
+  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank">LinkedIn</a></span>
 </footer>
 
 <script>

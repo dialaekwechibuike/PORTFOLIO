@@ -148,6 +148,12 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 .fade-up{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s ease;}
 .fade-up.visible{opacity:1;transform:translateY(0);}
 @media(max-width:768px){.chart-grid{grid-template-columns:1fr;}.canvas-wrap{height:280px;}h1{font-size:1.6rem;}}
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -162,14 +168,15 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 
 <!-- HERO -->
 <div class="hero">
-  <div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Network Optimisation Model</div>
+  <div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Network Optimisation Model</div>
   <div class="hero-badges">
-    <span class="badge badge-cyan">CUTS DISTRIBUTION COSTS 18%</span>
+    <span class="badge badge-cyan">CUTS DISTRIBUTION COSTS 18% ON SAMPLE DATA</span>
     <span class="badge badge-purple">LOGISTICS</span>
-    <span class="badge badge-green">PYTHON</span>
+    <span class="badge badge-green">WEB TOOL</span>
   </div>
   <h1>Network <span>Optimisation Model</span></h1>
-  <p class="hero-sub">Python linear programming model (PuLP + scipy) evaluating warehouse locations, lane allocations, and transport mode assignments to minimise total distribution cost while satisfying service level constraints across a 12 node European network.</p>
+  <p class="hero-sub">Browser demo of a linear programming approach evaluating warehouse locations, lane allocations, and transport mode assignments to minimise total distribution cost while satisfying service level constraints across a 12 node European network.</p>
 </div>
 
 <!-- PSF -->
@@ -183,8 +190,8 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
     </div>
     <div class="psf-card solution">
       <div class="psf-label">⚙ Solution</div>
-      <h3>LP Network Optimisation (PuLP)</h3>
-      <p>A Python model formulates the network as a minimum cost flow problem: minimise Σ(cost per lane × volume) subject to supply balance at each warehouse, demand satisfaction at each customer node, capacity constraints, and maximum service lead time per SLA band. Candidate warehouse locations evaluated via p median heuristic.</p>
+      <h3>LP Network Optimisation</h3>
+      <p>The demo frames the network as a minimum cost flow problem: minimise Σ(cost per lane × volume) subject to supply balance at each warehouse, demand satisfaction at each customer node, capacity constraints, and maximum service lead time per SLA band. Candidate warehouse locations evaluated via p median heuristic.</p>
     </div>
     <div class="psf-card findings">
       <div class="psf-label">✓ Findings</div>
@@ -331,7 +338,7 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
   <div class="advice-box">
     <h3>💡 Recommendations for Logistics Strategy Teams</h3>
     <ul>
-      <li>Network redesign typically delivers <strong>15 25% cost reduction</strong>   but only if the model constraints are realistic. Include maximum service lead time per customer tier and warehouse capacity ceilings as hard constraints, not soft guidelines.</li>
+      <li>Network redesign typically delivers <strong>15 to 25% cost reduction</strong>   but only if the model constraints are realistic. Include maximum service lead time per customer tier and warehouse capacity ceilings as hard constraints, not soft guidelines.</li>
       <li>Run the model <strong>annually at minimum</strong>: demand pattern shifts, fuel costs, and new customer acquisitions can erode an optimised network back to suboptimal within 18 months without re validation.</li>
       <li>Before closing any DC, model the <strong>transition cost</strong> (inventory rebalancing, lease break penalties, customer communication) against the steady state saving. Payback under 18 months is the typical go/no go threshold.</li>
       <li>Rail modal shift only pencils out above <strong>400km lane distance</strong>. Below this threshold, the handling cost premium and longer lead time erode the freight saving   validate your minimum distance before applying the model recommendation.</li>
@@ -345,7 +352,7 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 </div>
 
 <div class="page-nav">
-  <a class="btn-nav" href="project-15.html">← Procurement Savings</a>
+  <a class="btn-nav" href="project-14.html">← Demand Sensing</a>
   <a class="btn-nav" href="project-17.html">Batch Expiry Risk →</a>
 </div>
 

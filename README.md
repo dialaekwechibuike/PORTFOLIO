@@ -1,29 +1,17 @@
-# Chibuike Dialaekwe — Supply Chain Analytics Portfolio 🚀
+# Chibuike Dialaekwe: AI and Workflow Automation Portfolio
 
-**Live Website:** [chibuike-analytics.tech](https://chibuike-analytics.tech)
+**Live website:** [chibuike-analytics.tech](https://chibuike-analytics.tech)
 
-Welcome to the source code of my Supply Chain Analytics Portfolio! This repository contains 21 live, functional projects demonstrating how I turn messy data into actionable insights that move key performance indicators (KPIs) in supply chain operations.
+Source of my portfolio. I am an AI Automation Intern at Erste Hausverwaltung GmbH in Köln, looking for full time junior roles in AI automation, workflow automation and software integration.
 
-## 🎯 Focus Areas
-* **Logistics & Routing Optimization**
-* **Inventory Management & Demand Forecasting**
-* **Procurement Cost Analysis**
-* **Supply Chain Risk Monitoring**
+## What is in this repository
 
-## 🛠 Tech Stack & Tools Demonstrated
-* **Languages & Scripting:** Python, SQL
-* **Data Visualization:** Tableau, Power BI, Excel Advanced Dashboards
-* **Predictive & ML:** AI Models, SARIMA Forecasting
-* **Web:** HTML, CSS, JavaScript (Frontend UI)
+* `index.html`: the main page.
+* `project-*.html`: the live projects. Each one is a single HTML file that runs in the browser. They use public or simulated data, so the figures show what a tool can do and are not results delivered at a company.
+* `CNAME`: domain setup for GitHub Pages.
 
-## 📁 Repository Overview
-This repository contains a full static web application consisting of the main portfolio interface and 21 individual HTML/JS interactive dashboard projects. 
+## About me
 
-* `index.html`: The main landing page, hero section, and project gallery grid.
-* `project-*.html`: Individual interactive project breakdowns featuring data, problems, solutions, and impact metrics.
-* `CNAME`: Domain configuration for GitHub Pages hosting.
+M.A. European Business Management, TH Wildau. English (native), German (B2).
 
-## 📈 About Me
-I hold an **MSc in European Business Management** and am currently based in Berlin, Germany. I am passionate about leveraging data to eliminate supply chain bottlenecks and drive operational efficiency.
-
-🔗 **Connect with me:** [LinkedIn](https://linkedin.com/in/chibuike-dialaekwe-15582b248)
+[LinkedIn](https://www.linkedin.com/in/chibuike-dialaekwe/) | [GitHub](https://github.com/dialaekwechibuike)

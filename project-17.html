@@ -148,6 +148,12 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 .fade-up{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s ease;}
 .fade-up.visible{opacity:1;transform:translateY(0);}
 @media(max-width:768px){.chart-grid{grid-template-columns:1fr;}.alert-item{grid-template-columns:auto 1fr auto;}h1{font-size:1.6rem;}}
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -161,15 +167,15 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 </nav>
 
 <div class="hero">
-  <div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Batch Expiry Risk Manager</div>
+  <div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Batch Expiry Risk Manager</div>
   <div class="hero-badges">
-    <span class="badge badge-red">PREVENTS €380K IN WRITE OFFS</span>
+    <span class="badge badge-red">PREVENTS €380K IN WRITE OFFS ON SAMPLE DATA</span>
     <span class="badge badge-amber">INVENTORY</span>
-    <span class="badge badge-cyan">SQL</span>
-    <span class="badge badge-purple">EXCEL</span>
+    <span class="badge badge-cyan">WEB TOOL</span>
   </div>
   <h1>Batch Expiry <span>Risk Manager</span></h1>
-  <p class="hero-sub">SQL + Excel model that extracts batch level expiry data from ERP, calculates days to expiry, applies three tier risk classification (Critical / Warning / Monitor), and generates actionable disposal, markdown, and diversion recommendations per batch   surfacing alerts before write off becomes unavoidable.</p>
+  <p class="hero-sub">Browser tool that takes sample batch level expiry data, calculates days to expiry, applies three tier risk classification (Critical / Warning / Monitor), and generates actionable disposal, markdown, and diversion recommendations per batch   surfacing alerts before write off becomes unavoidable.</p>
 </div>
 
 <!-- PSF -->
@@ -183,8 +189,8 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
     </div>
     <div class="psf-card solution">
       <div class="psf-label">⚙ Solution</div>
-      <h3>SQL + Excel Batch Risk Model</h3>
-      <p>A scheduled SQL query extracts all batch records with shelf life &lt;90 days, computes Days to Expiry (DTE), and feeds into an Excel risk model that applies traffic light tiering (Critical &lt;30d, Warning 30 60d, Monitor 60 90d). Each batch receives a recommended action (Use Now / Markdown / Divert / Write Off Plan) with estimated recovery value.</p>
+      <h3>Browser Batch Risk Tool</h3>
+      <p>The tool takes sample batch records with shelf life &lt;90 days, computes Days to Expiry (DTE), and applies traffic light tiering (Critical &lt;30d, Warning 30 to 60d, Monitor 60 to 90d). Each batch receives a recommended action (Use Now / Markdown / Divert / Write Off Plan) with estimated recovery value.</p>
     </div>
     <div class="psf-card findings">
       <div class="psf-label">✓ Findings</div>
@@ -210,8 +216,8 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
     <h3>Batch Expiry Timeline   Days to Expiry (Gantt View, All Tiers)</h3>
     <div class="gantt-legend">
       <div class="gl-item"><div class="gl-dot" style="background:var(--red)"></div>Critical ≤30d</div>
-      <div class="gl-item"><div class="gl-dot" style="background:var(--amber)"></div>Warning 31 60d</div>
-      <div class="gl-item"><div class="gl-dot" style="background:var(--cyan)"></div>Monitor 61 90d</div>
+      <div class="gl-item"><div class="gl-dot" style="background:var(--amber)"></div>Warning 31 to 60d</div>
+      <div class="gl-item"><div class="gl-dot" style="background:var(--cyan)"></div>Monitor 61 to 90d</div>
       <div class="gl-item"><div class="gl-dot" style="background:var(--green)"></div>Safe >90d</div>
     </div>
     <div class="gantt-wrap"><canvas id="ganttChart"></canvas></div>
@@ -326,12 +332,12 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
   <div class="advice-box">
     <h3>💡 Recommendations for Inventory &amp; Warehouse Teams</h3>
     <ul>
-      <li><strong>FEFO (First Expiry, First Out)</strong> discipline prevents 60 70% of expiry write offs. It requires zero manual overrides in the WMS pick sequence   enforce it as a system locked rule, not a training guideline. Every manual pick override should trigger an alert to a supervisor.</li>
+      <li><strong>FEFO (First Expiry, First Out)</strong> discipline prevents 60 to 70% of expiry write offs. It requires zero manual overrides in the WMS pick sequence   enforce it as a system locked rule, not a training guideline. Every manual pick override should trigger an alert to a supervisor.</li>
       <li>Set automated DTE alerts at <strong>three thresholds</strong>: 90 days (plan), 60 days (act), 30 days (escalate). The 90 day trigger is the critical one   it gives enough time for markdown, customer diversion, or manufacturing schedule adjustment before value is destroyed.</li>
-      <li>For <strong>pharma and medical</strong> batches, write off is often the only compliant option once DTE &lt; shelf life threshold for patient safety. Build regulatory disposal cost into the risk model   it's frequently 3 4× the product write off value.</li>
-      <li><strong>Markdown recovery</strong> at the 31 60 day window typically recovers 60 75% of face value. At &lt;30 days, recovery drops to 20 40%. The markdown decision delay from 45 days to 15 days effectively destroys half the potential recovery value.</li>
+      <li>For <strong>pharma and medical</strong> batches, write off is often the only compliant option once DTE &lt; shelf life threshold for patient safety. Build regulatory disposal cost into the risk model   it's frequently 3 to 4× the product write off value.</li>
+      <li><strong>Markdown recovery</strong> at the 31 to 60 day window typically recovers 60 to 75% of face value. At &lt;30 days, recovery drops to 20 to 40%. The markdown decision delay from 45 days to 15 days effectively destroys half the potential recovery value.</li>
       <li>Root cause is almost always a <strong>forecasting or inbound ordering error</strong>. Map every Critical tier batch back to the original PO and demand forecast   batch expiry is a lagging indicator of upstream planning failure, not a warehouse problem.</li>
-      <li>Run the SQL extract <strong>weekly, not monthly</strong>. Monthly cadence means batches can enter Critical tier between runs with no actionable window remaining.</li>
+      <li>Run the expiry check <strong>weekly, not monthly</strong>. Monthly cadence means batches can enter Critical tier between runs with no actionable window remaining.</li>
     </ul>
     <div class="advice-takeaway">
       <strong>Key Takeaway:</strong> Every euro of batch write off represents a compound failure   a forecasting miss, a reorder error, and a FEFO enforcement gap   all undiscovered until too late. Prevention starts upstream; the expiry tracker just makes the damage visible before it becomes permanent.

@@ -201,6 +201,12 @@ tbody td { padding: 0.65rem 1rem; color: var(--text); white-space: nowrap; }
   .calc-grid { grid-template-columns: 1fr 1fr; }
   h1 { font-size: 1.6rem; }
 }
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -216,11 +222,12 @@ tbody td { padding: 0.65rem 1rem; color: var(--text); white-space: nowrap; }
 
 <!-- HERO -->
 <div class="hero">
-  <div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Inventory Turnover Benchmarker</div>
+  <div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Inventory Turnover Benchmarker</div>
   <div class="hero-badges">
     <span class="badge badge-red">BENCHMARKS VS INDUSTRY PEERS</span>
     <span class="badge badge-purple">INVENTORY</span>
-    <span class="badge badge-cyan">POWER BI</span>
+    <span class="badge badge-cyan">WEB TOOL</span>
   </div>
   <h1>Inventory Turnover <span>Benchmarker</span></h1>
   <p class="hero-sub">Compares internal inventory performance   ITR, DIO, GMROI, and dead stock %   against published industry benchmarks across Retail, FMCG, Industrial, and Automotive sectors with traffic light RAG status.</p>
@@ -237,8 +244,8 @@ tbody td { padding: 0.65rem 1rem; color: var(--text); white-space: nowrap; }
     </div>
     <div class="psf-card solution">
       <div class="psf-label">⚙ Solution</div>
-      <h3>Power BI Benchmark Model</h3>
-      <p>A Power BI model combining internal inventory data with published sector benchmarks (Retail, FMCG, Industrial, Automotive). Traffic light RAG status on ITR, DIO, GMROI, and dead stock % shows at a glance where performance lags or leads industry standards.</p>
+      <h3>Browser Benchmark Tool</h3>
+      <p>A browser tool combining sample inventory data with published sector benchmarks (Retail, FMCG, Industrial, Automotive). Traffic light RAG status on ITR, DIO, GMROI, and dead stock % shows at a glance where performance lags or leads industry standards.</p>
     </div>
     <div class="psf-card findings">
       <div class="psf-label">✓ Findings</div>
@@ -394,7 +401,7 @@ tbody td { padding: 0.65rem 1rem; color: var(--text); white-space: nowrap; }
   <div class="advice-box">
     <h3>💡 Recommendations for Inventory Leaders</h3>
     <ul>
-      <li>A 1 point improvement in Inventory Turnover Ratio typically frees <strong>8 12% of working capital</strong>   for this portfolio, that equals €320K €480K per ITR point gained.</li>
+      <li>A 1 point improvement in Inventory Turnover Ratio typically frees <strong>8 to 12% of working capital</strong>   for this portfolio, that equals €320K €480K per ITR point gained.</li>
       <li>Prioritise RED status categories in Automotive and Industrial first   they show the widest benchmark gaps and the highest trapped capital per SKU.</li>
       <li>Attack dead stock above 10% immediately: markdowns, liquidation auctions, or supplier buy back clauses are faster than slow sell through and free cash faster.</li>
       <li>GMROI below 2.0x signals margin compression on top of turnover lag   review pricing and supplier terms simultaneously with inventory reduction programmes.</li>

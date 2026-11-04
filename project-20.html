@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-<title>AI Replenishment Co Pilot | Chibuike Dialaekwe</title>
+<title>AI Replenishment Copilot | Chibuike Dialaekwe</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <style>
@@ -192,16 +192,16 @@ tr:hover td{background:var(--surface2);}
   </div>
 </nav>
 
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="hero">
-  <div class="breadcrumb"><a href="#">Home</a> › <a href="#">Projects</a> › Project 20</div>
-  <div class="badge">AUTOMATES 80% OF REPLENISHMENT DECISIONS</div>
-  <h1>AI Replenishment <span>Co Pilot</span></h1>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#projects">Projects</a> › Project 20</div>
+  <div class="badge">XGBOOST PLUS AI AGENT</div>
+  <h1>AI Replenishment <span>Copilot</span></h1>
   <div class="hero-meta">
-    <div class="meta-tag"><strong>Category:</strong> Forecasting</div>
-    <div class="meta-tag"><strong>Tools:</strong> AI   Python</div>
+    <div class="meta-tag"><strong>Category:</strong> Automation</div>
+    <div class="meta-tag"><strong>Tools:</strong> XGBoost, AI agent</div>
     <div class="meta-tag"><strong>Scope:</strong> 847 SKUs   5 Categories</div>
-    <div class="meta-tag"><strong>Impact:</strong> 80% Auto Decision Rate</div>
-    <div class="meta-tag"><strong>Period:</strong> Jan 2025   Mar 2026</div>
+    <div class="meta-tag"><strong>Impact:</strong> Cut a simulated planning task from 4 hours to 45 minutes</div>
   </div>
 </div>
 
@@ -263,8 +263,8 @@ tr:hover td{background:var(--surface2);}
     </div>
     <div class="psf-card solution">
       <div class="psf-label">Solution</div>
-      <h3>AI Co Pilot with confidence gated automation</h3>
-      <p>Built a Python based AI engine combining XGBoost demand forecasts, dynamic ROP calculation, and a confidence scoring model. Orders above 85% confidence auto approve; below that threshold, planners receive ranked recommendations with AI reasoning to review in minutes.</p>
+      <h3>AI Copilot with confidence gated automation</h3>
+      <p>An AI engine combining XGBoost demand forecasts, dynamic ROP calculation, and a confidence scoring model. Orders above 85% confidence auto approve; below that threshold, planners receive ranked recommendations with AI reasoning to review in minutes.</p>
     </div>
     <div class="psf-card findings">
       <div class="psf-label">Findings</div>
@@ -283,7 +283,7 @@ tr:hover td{background:var(--surface2);}
         <span class="live-dot"></span>
         LIVE AI RECOMMENDATIONS   <span id="feedCount" style="color:var(--accent)">12 PENDING</span>
       </div>
-      <span style="font-size:.75rem;color:var(--muted);font-family:var(--font-mono);">Updated: 2026 03 21 08:14</span>
+      <span style="font-size:.75rem;color:var(--muted);font-family:var(--font-mono);">Updated: 21.03.2026 08:14</span>
     </div>
     <div class="ai-feed-list" id="aiFeedList"></div>
   </div>
@@ -391,7 +391,7 @@ tr:hover td{background:var(--surface2);}
   <div class="section-title">12 Month Service Level Trajectory</div>
   <div class="forecast-wrap">
     <div class="forecast-controls">
-      <button class="fcst-btn active" id="fb0" onclick="setFcst(0,this)">Base: AI Co Pilot</button>
+      <button class="fcst-btn active" id="fb0" onclick="setFcst(0,this)">Base: AI Copilot</button>
       <button class="fcst-btn" id="fb1" onclick="setFcst(1,this)">Full Automation (95%+)</button>
       <button class="fcst-btn" id="fb2" onclick="setFcst(2,this)">Manual Baseline</button>
     </div>
@@ -428,7 +428,7 @@ tr:hover td{background:var(--surface2);}
       <li>Always log override reasons. After 30 overrides, mine the pattern: if 70%+ share a root cause (e.g. "promotional uplift"), feed that signal back into the model as a feature.</li>
       <li>AI replenishment works best when demand forecasting MAPE is below 20%. Deploy the Forecast Accuracy Scorecard (Project 18) as a prerequisite diagnostic.</li>
       <li>Safety stock set by a static formula will underperform a dynamic ML safety stock model   especially for lumpy or seasonal SKUs. Quantify the gap before go live.</li>
-      <li>Planner buy in is the biggest failure mode. Present the system as a co pilot, not a replacement. Share the "AI was right" vs "Human was right" scorecard monthly.</li>
+      <li>Planner buy in is the biggest failure mode. Present the system as a copilot, not a replacement. Share the "AI was right" vs "Human was right" scorecard monthly.</li>
     </ul>
     <div class="key-takeaway"><strong>Key Takeaway:</strong> Automation rate is a vanity metric   service level is what matters. An 80% automation rate achieving 98.2% service level outperforms 95% automation at 96% service level every time. Tune for outcomes, not throughput.</div>
   </div>
@@ -466,11 +466,11 @@ document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
 // ─── Dataset ─────────────────────────────────────────────────────────────────
 const CATS=['Electronics','FMCG','Pharma','Apparel','Industrial'];
 const SUPPLIERS={
-  Electronics:['Siemens AG','Bosch Tech','Infineon','NXP Semi','STMicro'],
-  FMCG:['Unilever SC','Nestlé Log','Henkel GmbH','P&G Europe','Kraft SC'],
-  Pharma:['Bayer AG','Roche GmbH','Novartis','Fresenius','AstraZeneca'],
-  Apparel:['H&M Supply','Zara SC','Hugo Boss','Adidas AG','Puma GmbH'],
-  Industrial:['Würth GmbH','Festo AG','Schunk GmbH','Trumpf SE','Kuka AG']
+  Electronics:['Electronics Supplier 1','Electronics Supplier 2','Electronics Supplier 3','Electronics Supplier 4','Electronics Supplier 5'],
+  FMCG:['FMCG Supplier 1','FMCG Supplier 2','FMCG Supplier 3','FMCG Supplier 4','FMCG Supplier 5'],
+  Pharma:['Pharma Supplier 1','Pharma Supplier 2','Pharma Supplier 3','Pharma Supplier 4','Pharma Supplier 5'],
+  Apparel:['Apparel Supplier 1','Apparel Supplier 2','Apparel Supplier 3','Apparel Supplier 4','Apparel Supplier 5'],
+  Industrial:['Industrial Supplier 1','Industrial Supplier 2','Industrial Supplier 3','Industrial Supplier 4','Industrial Supplier 5'],
 };
 const SKU_NAMES={
   Electronics:['LED Controller','MOSFET Module','IoT Gateway','Sensor Array','Power Supply','RF Transceiver'],

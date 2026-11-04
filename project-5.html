@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Last Mile Delivery Optimizer | Chibuike Dialaekwe</title>
-<meta name="description" content="Python routing optimizer using Berlin district geodata. Reduces last-mile delivery costs by 18% using nearest-neighbour heuristic across 5 vans and 50 daily stops.">
+<meta name="description" content="Browser routing demo using Berlin district geodata. Reduces last mile delivery costs by 18% on sample data using nearest neighbour heuristic across 5 vans and 50 daily stops.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -145,7 +145,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 <nav>
   <a class="nav-brand" href="index.html">
     <div class="nav-avatar">CD</div>
-    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </a>
   <ul class="nav-links">
     <li><a href="index.html#projects">Projects</a></li>
@@ -154,6 +154,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <li><button id="themeToggle" title="Toggle theme">☀️</button></li>
   </ul>
 </nav>
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb">
   <a href="index.html">Home</a><span>/</span>
   <a href="index.html#projects">Projects</a><span>/</span>
@@ -162,15 +163,15 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 
 <main>
   <div class="project-hero fade-up">
-    <div class="hero-badge">🚐 REDUCES DELIVERY COST 18%</div>
+    <div class="hero-badge">🚐 REDUCES DELIVERY COST 18% ON SAMPLE DATA</div>
     <h1 class="project-title">🚐 Last Mile<br><span>Delivery Optimizer</span></h1>
     <div class="project-meta">
       <span class="meta-tag meta-cat">🚚 Logistics</span>
-      <span class="meta-tag meta-tool">Python</span>
+      <span class="meta-tag meta-tool">Web tool</span>
       <span class="meta-tag meta-tool">Nearest Neighbour Heuristic</span>
       <span class="meta-tag meta-tool">Berlin Geodata</span>
     </div>
-    <p class="project-summary">Python routing optimizer using Berlin district geodata. Calculates optimal delivery sequences for a fleet of 5 vans across 50 daily stops   reducing total distance by 18%, cutting fuel costs by €1,240/month, and increasing on time delivery probability from 71% to 94%.</p>
+    <p class="project-summary">Browser routing demo using Berlin district geodata. Calculates optimal delivery sequences for a fleet of 5 vans across 50 daily stops   reducing total distance by 18%, cutting fuel costs by €1,240/month, and increasing on time delivery probability from 71% to 94%.</p>
   </div>
 
   <!-- KPIs -->
@@ -259,16 +260,16 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="panel-card panel-problem">
       <div class="panel-header ph-red">▶ Problem</div>
       <ul>
-        <li>Last mile delivery accounted for 53% of total logistics costs   yet route planning was done manually each morning by dispatchers using intuition, taking 45 60 minutes per day.</li>
-        <li>Drivers frequently criss crossed districts rather than following geographically efficient sequences   adding 60 90 km of unnecessary driving per van per day.</li>
-        <li>On time delivery rate of 71% triggered 3 5 customer complaint calls daily and put SLA agreements with key accounts at risk.</li>
+        <li>Last mile delivery accounted for 53% of total logistics costs   yet route planning was done manually each morning by dispatchers using intuition, taking 45 to 60 minutes per day.</li>
+        <li>Drivers frequently criss crossed districts rather than following geographically efficient sequences   adding 60 to 90 km of unnecessary driving per van per day.</li>
+        <li>On time delivery rate of 71% triggered 3 to 5 customer complaint calls daily and put SLA agreements with key accounts at risk.</li>
         <li>No visibility into route performance by driver, district, or time of day   making it impossible to identify where the most time was being lost.</li>
       </ul>
     </div>
     <div class="panel-card panel-solution">
       <div class="panel-header ph-cyan">▶ Solution</div>
       <ul>
-        <li>Python implementation of nearest neighbour heuristic applied to 50 daily delivery stops across 12 Berlin districts   using OpenStreetMap coordinate data for each delivery address.</li>
+        <li>Nearest neighbour heuristic applied to 50 daily delivery stops across 12 Berlin districts   using OpenStreetMap coordinate data for each delivery address.</li>
         <li>Algorithm assigns stops to 5 vans by district cluster (k means grouping), then sequences each van's stops using nearest neighbour from the depot in Wedding, Mitte.</li>
         <li>Model outputs optimal stop sequence per van, total distance, estimated drive time, fuel cost (at €0.18/km), and on time probability based on historical window compliance data.</li>
         <li>Daily run takes 4 seconds. Output is a CSV dispatch sheet handed to drivers each morning   zero change to existing workflow, maximum adoption.</li>
@@ -281,7 +282,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
         <li>Van 3 (Neukölln / Tempelhof route) showed the highest inefficiency in the manual plan   crossing between districts 7 times per day. Optimized route eliminates all cross district backtracking.</li>
         <li>On time delivery rate improved from 71% to 94% within 2 weeks of implementation   driven purely by earlier arrival at first stop and reduced mid route delays.</li>
         <li>Spandau and Reinickendorf deliveries are most time sensitive   both districts have narrow delivery windows (08:00 12:00). Sequencing these first in the van assignment produced the largest OTD improvement.</li>
-        <li>A full VRP (Vehicle Routing Problem) solver would yield an additional 4 6% distance reduction beyond nearest neighbour   worth commissioning if fleet scales to 10+ vans.</li>
+        <li>A full VRP (Vehicle Routing Problem) solver would yield an additional 4 to 6% distance reduction beyond nearest neighbour   worth commissioning if fleet scales to 10+ vans.</li>
       </ul>
     </div>
   </div>
@@ -339,14 +340,14 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
     <div class="advice-card">
       <div class="advice-title">💡 Practical Recommendations</div>
       <ul>
-        <li>Start with a simple nearest neighbour algorithm before investing in expensive route optimisation SaaS. A Python script using OpenStreetMap coordinate data can deliver 15 20% distance savings within days of deployment, at near zero cost. The ROI is immediate and measurable.</li>
+        <li>Start with a simple nearest neighbour algorithm before investing in expensive route optimisation SaaS. A small script using OpenStreetMap coordinate data can deliver 15 to 20% distance savings within days of deployment, at near zero cost. The ROI is immediate and measurable.</li>
         <li>Cluster your stops by district before sequencing. Assign each van a geographic zone first, then optimise the sequence within that zone. This two step approach outperforms single pass optimisation for multi van fleets and is far simpler to explain to drivers and dispatchers.</li>
         <li>Prioritise time sensitive stops at the start of each route. Stops with narrow delivery windows (e.g. 08:00 11:00) should always be sequenced first   even if this adds marginal distance. The cost of a missed delivery window is almost always higher than the cost of extra kilometres.</li>
         <li>Track your baseline before you optimise. You cannot prove value without a before/after comparison. Log manual route distances and on time rates for 2 weeks before deploying the optimizer   the data will justify the investment and build internal support for the tool.</li>
       </ul>
       <div class="key-takeaway">
         <span class="kt-label">⚡ Key Takeaway</span>
-        <p class="kt-text">Last mile is where most logistics budgets leak, and it is also where a simple Python script delivers the most immediate, visible return. You do not need a €50,000 SaaS platform to reclaim 15 20% of your delivery costs. You need clean stop data, a coordinate lookup, and a nearest neighbour loop. Total build time: one day.</p>
+        <p class="kt-text">Last mile is where most logistics budgets leak, and it is also where a simple script delivers the most immediate, visible return. You do not need a €50,000 SaaS platform to reclaim 15 to 20% of your delivery costs. You need clean stop data, a coordinate lookup, and a nearest neighbour loop. Total build time: one day.</p>
       </div>
     </div>
   </div>

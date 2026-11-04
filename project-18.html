@@ -163,6 +163,12 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 .fade-up{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s ease;}
 .fade-up.visible{opacity:1;transform:translateY(0);}
 @media(max-width:768px){.chart-grid{grid-template-columns:1fr;}.league-grid{grid-template-columns:1fr 1fr;}h1{font-size:1.6rem;}}
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -176,14 +182,15 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
 </nav>
 
 <div class="hero">
-  <div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Forecast Accuracy Scorecard</div>
+  <div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html">Projects</a> / Forecast Accuracy Scorecard</div>
   <div class="hero-badges">
-    <span class="badge badge-cyan">CUTS FORECAST ERROR 30%</span>
+    <span class="badge badge-cyan">CUTS FORECAST ERROR 30% ON SAMPLE DATA</span>
     <span class="badge badge-amber">FORECASTING</span>
-    <span class="badge badge-purple">POWER BI</span>
+    <span class="badge badge-purple">WEB TOOL</span>
   </div>
   <h1>Forecast Accuracy <span>Scorecard</span></h1>
-  <p class="hero-sub">Power BI scorecard breaking down MAPE, BIAS, and MAE by SKU, planner, category, and time horizon   with planner league table, root cause classification, MAPE heatmap, and traffic light RAG status to drive accountability and targeted improvement.</p>
+  <p class="hero-sub">Browser scorecard breaking down MAPE, BIAS, and MAE by SKU, planner, category, and time horizon   with planner league table, root cause classification, MAPE heatmap, and traffic light RAG status to drive accountability and targeted improvement.</p>
 </div>
 
 <!-- PSF -->
@@ -197,8 +204,8 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
     </div>
     <div class="psf-card solution">
       <div class="psf-label">⚙ Solution</div>
-      <h3>Power BI Multi Dimensional Scorecard</h3>
-      <p>A Power BI model computing MAPE, BIAS (directional error), and MAE at SKU × planner × week × horizon level. Planner league table creates accountability. Root cause classification (over forecast, under forecast, lumpy demand, new product) enables targeted intervention. Heatmap surfaces persistent problem categories and weeks.</p>
+      <h3>Browser Multi Dimensional Scorecard</h3>
+      <p>A browser tool computing MAPE, BIAS (directional error), and MAE at SKU × planner × week × horizon level. Planner league table creates accountability. Root cause classification (over forecast, under forecast, lumpy demand, new product) enables targeted intervention. Heatmap surfaces persistent problem categories and weeks.</p>
     </div>
     <div class="psf-card findings">
       <div class="psf-label">✓ Findings</div>
@@ -225,8 +232,8 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
       <span class="hl-label">MAPE:</span>
       <div class="hl-scale">
         <div class="hl-cell" style="background:rgba(0,255,136,0.7)"></div><span style="font-size:.68rem;color:var(--muted)">&lt;10%</span>
-        <div class="hl-cell" style="background:rgba(0,212,255,0.65)"></div><span style="font-size:.68rem;color:var(--muted)">10 20%</span>
-        <div class="hl-cell" style="background:rgba(255,184,0,0.7)"></div><span style="font-size:.68rem;color:var(--muted)">20 30%</span>
+        <div class="hl-cell" style="background:rgba(0,212,255,0.65)"></div><span style="font-size:.68rem;color:var(--muted)">10 to 20%</span>
+        <div class="hl-cell" style="background:rgba(255,184,0,0.7)"></div><span style="font-size:.68rem;color:var(--muted)">20 to 30%</span>
         <div class="hl-cell" style="background:rgba(255,68,102,0.7)"></div><span style="font-size:.68rem;color:var(--muted)">&gt;30%</span>
       </div>
     </div>
@@ -339,7 +346,7 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
   <div class="advice-box">
     <h3>💡 Recommendations for Demand Planning Leaders</h3>
     <ul>
-      <li><strong>MAPE below 15% at SKU level is world class</strong>; most organisations run at 25 35%. Target 20% as a 12 month milestone and treat sub 20% as a competitive advantage in working capital efficiency and service levels.</li>
+      <li><strong>MAPE below 15% at SKU level is world class</strong>; most organisations run at 25 to 35%. Target 20% as a 12 month milestone and treat sub 20% as a competitive advantage in working capital efficiency and service levels.</li>
       <li>The planner league table is a management tool, not a blame tool. Use it to identify <strong>coaching opportunities and process gaps</strong>   the planner with the highest MAPE is often managing the most volatile SKUs or the weakest data quality, not making poor decisions.</li>
       <li><strong>BIAS is more actionable than MAPE</strong>. Persistent positive bias (chronic over forecast) inflates inventory and masks actual demand signals. Persistent negative bias (under forecast) causes stockouts. Target BIAS within ±5% before attacking absolute MAPE.</li>
       <li>Root cause analysis must be SKU level, not aggregate. <strong>Over forecast in promotionals</strong> and <strong>lumpy demand in industrial</strong> require completely different interventions   blending them into a single MAPE improvement programme dilutes both.</li>
@@ -347,7 +354,7 @@ tbody td{padding:.65rem 1rem;color:var(--text);white-space:nowrap;}
       <li>Run a monthly <strong>forecast review cadence</strong>: top 10 error SKUs reviewed with root cause per planner, compared to prior month. The scorecard only creates value if someone acts on it   the cadence is the governance mechanism.</li>
     </ul>
     <div class="advice-takeaway">
-      <strong>Key Takeaway:</strong> A 1% MAPE improvement across a €50M+ planning portfolio typically frees 0.5 1% of working capital. The scorecard does not improve forecast accuracy   the conversations it forces between planners, sales, and finance do.
+      <strong>Key Takeaway:</strong> A 1% MAPE improvement across a €50M+ planning portfolio typically frees 0.5 to 1% of working capital. The scorecard does not improve forecast accuracy   the conversations it forces between planners, sales, and finance do.
     </div>
   </div>
 </div>

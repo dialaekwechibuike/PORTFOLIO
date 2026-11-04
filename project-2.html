@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Inventory Optimization Engine | Chibuike Dialaekwe</title>
-<meta name="description" content="ABC/XYZ segmentation model for 500+ SKUs with automated safety stock calculation, dynamic reorder points, and 90-day forward stock projection.">
+<meta name="description" content="ABC/XYZ segmentation model for 500+ SKUs with automated safety stock calculation, dynamic reorder points, and 90 day forward stock projection.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -165,7 +165,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 <nav>
   <a class="nav-brand" href="index.html">
     <div class="nav-avatar">CD</div>
-    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// supply chain</div></div>
+    <div><div class="nav-name">Chibuike Dialaekwe</div><div class="nav-tag">// ai automation</div></div>
   </a>
   <ul class="nav-links">
     <li><a href="index.html#projects">Projects</a></li>
@@ -175,6 +175,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
   </ul>
 </nav>
 
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb">
   <a href="index.html">Home</a><span>/</span>
   <a href="index.html#projects">Projects</a><span>/</span>
@@ -184,16 +185,15 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
 <main>
 
   <div class="project-hero fade-up">
-    <div class="hero-badge">⚡ REDUCES STOCKOUT RISK 40%</div>
+    <div class="hero-badge">⚡ REDUCES STOCKOUT RISK 40% ON SAMPLE DATA</div>
     <h1 class="project-title">📦 Inventory<br><span>Optimization Engine</span></h1>
     <div class="project-meta">
       <span class="meta-tag meta-cat">📦 Inventory</span>
-      <span class="meta-tag meta-tool">Power BI</span>
-      <span class="meta-tag meta-tool">Excel</span>
+      <span class="meta-tag meta-tool">Web tool</span>
       <span class="meta-tag meta-tool">ABC/XYZ Analysis</span>
     </div>
     <p class="project-summary">
-      Power BI dashboard classifying 500+ SKUs by ABC/XYZ segmentation, automating safety stock calculations, and generating reorder point recommendations   cutting stockout risk by 40% and eliminating manual replenishment guesswork.
+      Browser dashboard classifying 500+ sample SKUs by ABC/XYZ segmentation, automating safety stock calculations, and generating reorder point recommendations   cutting stockout risk by 40% on sample data and eliminating manual replenishment guesswork.
     </p>
   </div>
 
@@ -277,8 +277,8 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
       <ul>
         <li>Built ABC/XYZ segmentation model classifying all 512 SKUs across a 3×3 matrix based on 12 months of sales history and coefficient of variation calculation.</li>
         <li>Safety stock formula: Z score × √(lead time) × demand standard deviation   applied per ABC/XYZ tier with differentiated service level targets (99.5% for AX, 90% for CZ).</li>
-        <li>Dynamic reorder points recalculate automatically when weekly demand data refreshes in Power BI, triggering colour coded replenishment alerts.</li>
-        <li>Power BI dashboard consolidates all 512 SKUs into a single view with drill down by category, supplier, warehouse zone, and ABC/XYZ class.</li>
+        <li>Reorder points are calculated from the demand data and trigger colour coded replenishment alerts.</li>
+        <li>Browser dashboard consolidates all 512 sample SKUs into a single view with drill down by category, supplier, warehouse zone, and ABC/XYZ class.</li>
       </ul>
     </div>
     <div class="panel-card panel-findings">
@@ -309,7 +309,7 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
       <div class="chart-wrap"><canvas id="chartForecast"></canvas></div>
     </div>
     <div class="forecast-summary">
-      <strong>Base scenario:</strong> A class average stock level is projected to stabilise at 340 380 units over the next 90 days as dynamic reorder points align supply with actual demand patterns. The reorder trigger fires 2 days earlier than the static model in 68% of cases, preventing 5 6 stockout events per quarter. <strong>Pessimistic scenario</strong> assumes lead time extension of +3 days across key suppliers (supplier disruption), pushing safety stock requirements up by 22% and potentially triggering 2 3 additional stockout events if not pre empted. <strong>Optimistic scenario</strong> assumes all AX/AY suppliers accept VMI arrangements, reducing stock holding costs by a further €62,000 over the 90 day period.
+      <strong>Base scenario:</strong> A class average stock level is projected to stabilise at 340 to 380 units over the next 90 days as dynamic reorder points align supply with actual demand patterns. The reorder trigger fires 2 days earlier than the static model in 68% of cases, preventing 5 to 6 stockout events per quarter. <strong>Pessimistic scenario</strong> assumes lead time extension of +3 days across key suppliers (supplier disruption), pushing safety stock requirements up by 22% and potentially triggering 2 to 3 additional stockout events if not pre empted. <strong>Optimistic scenario</strong> assumes all AX/AY suppliers accept VMI arrangements, reducing stock holding costs by a further €62,000 over the 90 day period.
     </div>
   </div>
 
@@ -347,13 +347,13 @@ tbody td{padding:10px 14px;color:var(--text);vertical-align:middle}
       <div class="advice-title">💡 Practical Recommendations</div>
       <ul>
         <li>Implement ABC/XYZ matrix segmentation before investing in expensive ERP replenishment modules. The 80/20 principle applies   20% of SKUs drive 80% of stockout events. Focus safety stock buffers and planner attention on your AX and AY segments first.</li>
-        <li>Never use a single service level target across all SKUs. A 99.5% service level for a CZ product is a waste of capital. Tiered service levels (99.5% / 97% / 90% / 85% by ABC/XYZ band) typically reduce total safety stock by 15 25% with no meaningful customer impact.</li>
+        <li>Never use a single service level target across all SKUs. A 99.5% service level for a CZ product is a waste of capital. Tiered service levels (99.5% / 97% / 90% / 85% by ABC/XYZ band) typically reduce total safety stock by 15 to 25% with no meaningful customer impact.</li>
         <li>Rebuild your safety stock formula using actual demand standard deviation, not a flat "X weeks of cover" rule. The flat cover approach consistently over stocks stable products and under stocks volatile ones   exactly the wrong trade off.</li>
         <li>Run a quarterly ABC/XYZ recalculation. Product demand patterns shift   a previously stable AX product may migrate to AY if a competitor enters. Static segmentation from 2 years ago is actively misleading your planners.</li>
       </ul>
       <div class="key-takeaway">
         <span class="kt-label">⚡ Key Takeaway</span>
-        <p class="kt-text">The fastest working capital release in inventory management comes not from buying less   but from buying the right amount of the right things. A properly segmented safety stock model that applies high buffers to truly critical SKUs and near zero buffers to low value, erratic ones typically frees 10 20% of inventory working capital within the first quarter of implementation.</p>
+        <p class="kt-text">The fastest working capital release in inventory management comes not from buying less   but from buying the right amount of the right things. A properly segmented safety stock model that applies high buffers to truly critical SKUs and near zero buffers to low value, erratic ones typically frees 10 to 20% of inventory working capital within the first quarter of implementation.</p>
       </div>
     </div>
   </div>

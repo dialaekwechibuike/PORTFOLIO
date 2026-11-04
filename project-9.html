@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Freight Spend Intelligence   Chibuike Dialaekwe</title>
+<title>Freight Spend Intelligence | Chibuike Dialaekwe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -181,6 +181,12 @@ footer a{color:var(--cyan);text-decoration:none;}
   .savings-grid{grid-template-columns:repeat(2,1fr);}
   nav .nav-right .nav-link{display:none;}
 }
+
+/* Keep fixed width grids inside a phone screen */
+@media (max-width: 640px) {
+  .charts-grid, .chart-grid, .psf-grid, .pipeline-grid, .review-list, .savings-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .chart-card, .psf-card, .pipeline-col, .saving-card { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -191,7 +197,7 @@ footer a{color:var(--cyan);text-decoration:none;}
     <div class="cd-avatar">CD</div>
     <div>
       <div class="nav-brand">Chibuike Dialaekwe</div>
-      <div class="nav-tag">// supply chain</div>
+      <div class="nav-tag">// ai automation</div>
     </div>
   </div>
   <div class="nav-right">
@@ -202,18 +208,18 @@ footer a{color:var(--cyan);text-decoration:none;}
   </div>
 </nav>
 
+<div style="max-width:1100px;width:calc(100% - 32px);box-sizing:border-box;margin:12px auto;padding:10px 16px;border:1px solid var(--border,rgba(128,128,128,.3));border-radius:10px;font-size:.85rem;line-height:1.5;">Demo web tool built with Claude Code and Codex, using public or simulated data. Figures on this page show what the tool can do. They are not results delivered at a company.</div>
 <div class="breadcrumb">
   <a href="index.html">Home</a> &rsaquo; <a href="index.html#projects">Projects</a> &rsaquo; Freight Spend Intelligence
 </div>
 
 <!-- HERO -->
 <div class="hero fade-up">
-  <div class="hero-badge"><span class="badge-dot"></span>🚚 UNCOVERS HIDDEN FREIGHT COSTS</div>
+  <div class="hero-badge"><span class="badge-dot"></span>🚚 UNCOVERS HIDDEN FREIGHT COSTS ON SAMPLE DATA</div>
   <h1>Freight Spend<br /><span>Intelligence</span></h1>
   <div class="hero-meta">
     <span class="tag tag-cat">🚚 Logistics</span>
-    <span class="tag tag-tool">SQL</span>
-    <span class="tag tag-tool">Python</span>
+    <span class="tag tag-tool">Web tool</span>
   </div>
   <p class="hero-problem">Freight costs are fragmented across 8 carriers, multiple freight forwarders, and disconnected invoice systems   making total cost of shipment nearly impossible to benchmark. No lane level visibility exists, so overpayments accumulate undetected. Carriers set rates knowing shippers lack the data to challenge them.</p>
 </div>
@@ -231,10 +237,10 @@ footer a{color:var(--cyan);text-decoration:none;}
   <div class="ctrl-group">
     <span class="ctrl-label">CARRIER:</span>
     <button class="filter-btn active" onclick="applyFilter('carrier','All',this)">All Carriers</button>
-    <button class="filter-btn" onclick="applyFilter('carrier','DHL',this)">DHL</button>
-    <button class="filter-btn" onclick="applyFilter('carrier','DB Schenker',this)">DB Schenker</button>
-    <button class="filter-btn" onclick="applyFilter('carrier','Kuehne+Nagel',this)">K+N</button>
-    <button class="filter-btn" onclick="applyFilter('carrier','DSV',this)">DSV</button>
+    <button class="filter-btn" onclick="applyFilter('carrier','Carrier Alpha',this)">Carrier Alpha</button>
+    <button class="filter-btn" onclick="applyFilter('carrier','Carrier Bravo',this)">Carrier Bravo</button>
+    <button class="filter-btn" onclick="applyFilter('carrier','Carrier Charlie',this)">K+N</button>
+    <button class="filter-btn" onclick="applyFilter('carrier','Carrier Delta',this)">Carrier Delta</button>
   </div>
   <div class="ctrl-group">
     <span class="ctrl-label">OVERCHARGE:</span>
@@ -332,9 +338,9 @@ footer a{color:var(--cyan);text-decoration:none;}
     <div class="psf-card solution">
       <div class="psf-header"><span class="psf-icon">🔵</span><span class="psf-label">▶ SOLUTION</span></div>
       <ul class="psf-list">
-        <li>SQL pipeline extracting and normalising freight invoice data from 8 carrier portals into a unified <code style="font-family:'Space Mono',monospace;font-size:12px;background:var(--bg3);padding:1px 5px;border-radius:3px;">freight_invoice_fact</code> table with standardised lane, weight, mode, and cost fields</li>
-        <li>Python benchmarking script pulls market rate indices (Freightos Baltic Index for sea, Xeneta benchmarks for road/air) and calculates variance per lane   flags any lane &gt;15% above benchmark as overcharge</li>
-        <li>Power BI dashboard visualising spend by carrier, lane, mode, and month   with drill through from overcharge alerts directly to invoice level detail for dispute resolution</li>
+        <li>Sample freight invoice data from 8 carriers, normalised into one table with standardised lane, weight, mode and cost fields</li>
+        <li>Each lane is compared with a sample market rate benchmark, and any lane &gt;15% above benchmark is flagged as overcharge</li>
+        <li>Browser dashboard visualising spend by carrier, lane, mode, and month   with drill through from overcharge alerts directly to invoice level detail for dispute resolution</li>
         <li>Modal shift analyser calculates CO₂ and cost saving from switching flagged air shipments to road or rail, linking freight optimisation to ESG reporting requirements</li>
       </ul>
     </div>
@@ -343,7 +349,7 @@ footer a{color:var(--cyan);text-decoration:none;}
       <ul class="psf-list">
         <li>27% of lanes were priced above the market benchmark   with the Hamburg→Warsaw road lane overcharged by 34%, representing €48,000 in addressable annual savings from a single route renegotiation</li>
         <li>Air freight accounted for 38% of total spend but only 12% of shipment volume   analysis revealed 41% of air shipments could have moved by express road at 65% lower cost per kg</li>
-        <li>DB Schenker showed the highest cost/kg variance at +21% above benchmark on Central European lanes   direct renegotiation using this data secured a 17% rate reduction within 6 weeks</li>
+        <li>Carrier Bravo showed the highest cost/kg variance at +21% above benchmark on Central European lanes   direct renegotiation using this data secured a 17% rate reduction within 6 weeks</li>
         <li>Consolidating 3 partially loaded sea freight shipments per month into 1 full FCL container would reduce sea freight cost by €31,000 annually while also reducing Scope 3 emissions</li>
         <li>Total identified savings across all flagged lanes: <strong>€214,000/year</strong>   representing 12.4% of total freight spend</li>
       </ul>
@@ -375,9 +381,9 @@ footer a{color:var(--cyan);text-decoration:none;}
   <div class="advice-card">
     <div class="advice-title">Freight Cost Control   Key Recommendations</div>
     <ul class="advice-list">
-      <li>Before renegotiating carrier contracts, build a lane level spend database first. Carriers set rates knowing shippers lack visibility. Even 3 months of clean freight data gives you the negotiating leverage to reduce rates 10 20%   far more than general volume arguments achieve.</li>
+      <li>Before renegotiating carrier contracts, build a lane level spend database first. Carriers set rates knowing shippers lack visibility. Even 3 months of clean freight data gives you the negotiating leverage to reduce rates 10 to 20%   far more than general volume arguments achieve.</li>
       <li>Benchmark every lane separately, not just total contract value. A carrier can give you a 3% overall rate reduction while quietly raising rates on your highest volume lanes by 8%. Lane by lane benchmarking closes this loophole entirely.</li>
-      <li>Audit your modal split quarterly. Air freight usage drifts upward over time as operations teams default to speed   often unnecessarily. A simple rule: any shipment under 800km and non urgent should be road. Any >5,000km and non urgent should be sea. Apply it systematically and you will find 10 20% of your air spend is avoidable.</li>
+      <li>Audit your modal split quarterly. Air freight usage drifts upward over time as operations teams default to speed   often unnecessarily. A simple rule: any shipment under 800km and non urgent should be road. Any >5,000km and non urgent should be sea. Apply it systematically and you will find 10 to 20% of your air spend is avoidable.</li>
       <li>Connect freight optimisation to your ESG reporting from day one. The same analysis that finds cost savings also identifies Scope 3 emission reductions. Presenting freight savings alongside CO₂ reduction numbers gives the project dual business justification and is increasingly expected by sustainability conscious customers.</li>
     </ul>
     <div class="takeaway">
@@ -388,12 +394,12 @@ footer a{color:var(--cyan);text-decoration:none;}
 </div>
 
 <div class="nav-bottom fade-up">
-  <a href="project-8.html" class="btn-back">← S&OP; Simulator</a>
+  <a href="project-8.html" class="btn-back">← S&amp;OP Simulator</a>
   <a href="project-10.html" class="btn-next">Next: Reorder Point Automation →</a>
 </div>
 
 <footer>
-  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://linkedin.com/in/chibuike-dialaekwe-15582b248" target="_blank">LinkedIn</a></span>
+  <span>© 2026 Chibuike Dialaekwe   <a href="mailto:Dialaekwechibuike@gmail.com">Dialaekwechibuike@gmail.com</a>   <a href="https://www.linkedin.com/in/chibuike-dialaekwe/" target="_blank">LinkedIn</a></span>
 </footer>
 
 <script>
@@ -421,14 +427,14 @@ document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
 /* ----------------------------------------------------------------
    DATA GENERATION
 ---------------------------------------------------------------- */
-const CARRIERS = ['DHL', 'DB Schenker', 'Kuehne+Nagel', 'DSV', 'Geodis', 'XPO Logistics', 'Rhenus', 'UPS'];
+const CARRIERS = ['Carrier Alpha', 'Carrier Bravo', 'Carrier Charlie', 'Carrier Delta', 'Carrier Echo', 'Carrier Foxtrot', 'Carrier Golf', 'Carrier Hotel'];
 const MODES = ['Road', 'Sea', 'Air', 'Rail'];
 const MODE_W = [0.45, 0.25, 0.20, 0.10];
 const CARRIER_MODE = {
-  'DHL': ['Road', 'Air'], 'DB Schenker': ['Road', 'Rail', 'Sea'],
-  'Kuehne+Nagel': ['Sea', 'Air', 'Road'], 'DSV': ['Road', 'Sea', 'Air'],
-  'Geodis': ['Road', 'Sea'], 'XPO Logistics': ['Road'],
-  'Rhenus': ['Road', 'Rail', 'Sea'], 'UPS': ['Road', 'Air']
+  'Carrier Alpha': ['Road', 'Air'], 'Carrier Bravo': ['Road', 'Rail', 'Sea'],
+  'Carrier Charlie': ['Sea', 'Air', 'Road'], 'Carrier Delta': ['Road', 'Sea', 'Air'],
+  'Carrier Echo': ['Road', 'Sea'], 'Carrier Foxtrot': ['Road'],
+  'Carrier Golf': ['Road', 'Rail', 'Sea'], 'Carrier Hotel': ['Road', 'Air']
 };
 
 const LANES = [
@@ -446,8 +452,8 @@ const LANES = [
 
 const BASE_RATES_PER_KM = { Road: 0.0018, Sea: 0.00008, Air: 0.0045, Rail: 0.0012 };
 const CARRIER_PREMIUM = {
-  'DHL': 1.08, 'DB Schenker': 1.21, 'Kuehne+Nagel': 1.18, 'DSV': 1.12,
-  'Geodis': 1.09, 'XPO Logistics': 1.05, 'Rhenus': 1.14, 'UPS': 1.11
+  'Carrier Alpha': 1.08, 'Carrier Bravo': 1.21, 'Carrier Charlie': 1.18, 'Carrier Delta': 1.12,
+  'Carrier Echo': 1.09, 'Carrier Foxtrot': 1.05, 'Carrier Golf': 1.14, 'Carrier Hotel': 1.11
 };
 
 function rnd(min, max) { return +(Math.random() * (max - min) + min).toFixed(2); }
