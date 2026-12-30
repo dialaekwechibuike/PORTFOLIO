@@ -1461,7 +1461,7 @@ footer {
     </div>
     <div class="hero-stats">
       <div class="stat-item">
-        <span class="stat-number">20</span>
+        <span class="stat-number">21</span>
         <span class="stat-label">Live Projects</span>
       </div>
       <div class="stat-item">
@@ -1752,6 +1752,12 @@ footer {
     <h2 class="section-title fade-up">Self Initiated Projects</h2>
     <p class="section-sub fade-up work-meta">Since 07/2025. The n8n workflows are my own hands on work. The web tools are built with Claude Code and Codex.</p>
     <div class="case-studies-grid two-col">
+      <a class="case-card fade-up" href="invoice-reader/">
+        <div class="case-emoji">🧾</div>
+        <div class="case-title">Invoice Reader</div>
+        <p class="case-desc">Reads made-up invoices, checks the maths and gives unclear cases to a person. With dashboard, audit trail and export.</p>
+        <span class="case-link">Open Project →</span>
+      </a>
       <a class="case-card fade-up" href="project-21.html">
         <div class="case-emoji">🏢</div>
         <div class="case-title">n8n Nebenkostenassistent</div>
@@ -1782,7 +1788,7 @@ footer {
 <section id="projects">
   <span class="section-eyebrow fade-up">// everything live</span>
   <h2 class="section-title fade-up">Live Projects</h2>
-  <p class="section-sub fade-up">20 live projects you can open in the browser. The web tools were built with Claude Code and Codex: I set the problem and the requirements. The n8n workflows are my own hands on work. Most of the tools tackle logistics and inventory problems, which I know from my warehouse work.</p>
+  <p class="section-sub fade-up">21 live projects you can open in the browser. The web tools were built with Claude Code and Codex: I set the problem and the requirements. The n8n workflows are my own hands on work. Most of the tools tackle logistics and inventory problems, which I know from my warehouse work.</p>
   <p class="section-note fade-up">Data and scenarios use public datasets or altered figures for demonstration. All tools are fully functional.</p>
 
   <!-- FILTER BAR -->
@@ -1796,8 +1802,8 @@ footer {
     </div>
     <div class="chips-row">
       <span class="chip-label">Category:</span>
-      <button class="chip active" data-filter="category" data-value="all" onclick="filterCategory(this)">All (20)</button>
-      <button class="chip" data-filter="category" data-value="automation" onclick="filterCategory(this)">🤖 Automation (2)</button>
+      <button class="chip active" data-filter="category" data-value="all" onclick="filterCategory(this)">All (21)</button>
+      <button class="chip" data-filter="category" data-value="automation" onclick="filterCategory(this)">🤖 Automation (3)</button>
       <button class="chip" data-filter="category" data-value="logistics" onclick="filterCategory(this)">🚚 Logistics (5)</button>
       <button class="chip" data-filter="category" data-value="inventory" onclick="filterCategory(this)">📦 Inventory (5)</button>
       <button class="chip" data-filter="category" data-value="procurement" onclick="filterCategory(this)">🛒 Procurement (4)</button>
@@ -1817,6 +1823,28 @@ footer {
 
   <!-- PROJECTS GRID -->
   <div id="projectsGrid">
+
+    <!-- INVOICE READER -->
+    <div class="project-card fade-up" data-category="automation" data-tools="web python" data-title="invoice reader rechnung" data-text="invoices rechnungen pdf xrechnung zugferd check amounts duplicates iban accounting review dashboard audit trail export python">
+      <div class="card-chart-area" style="padding:0">
+        <img src="invoice-reader/desk-calm.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">
+        <span class="card-badge" style="background:#111c44;color:#fff">🧾 INVOICE READER</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag tag-category">🤖 Automation</span>
+          <span class="tag tag-tool">Python</span>
+          <span class="tag tag-tool">Web tool</span>
+        </div>
+        <div class="card-title">🧾 Invoice Reader</div>
+        <span class="card-problem-label">▶ PROBLEM</span>
+        <p class="card-problem">Many companies still type invoices by hand. A wrong amount, a second copy or a changed bank account is easy to miss.</p>
+        <span class="card-solution-label">▶ SOLUTION</span>
+        <p class="card-solution">Three helpers read, check and file each invoice with fixed rules. Unclear ones stop with the reason, and a person decides in the dashboard.</p>
+        <div class="card-result"><span class="card-result-label">▶ Capability</span><p class="card-result-text">Tested on 60 made-up invoices. All 12 with an unknown design were stopped for a person</p></div>
+        <div class="card-cta"><a href="invoice-reader/">Open Live Project →</a></div>
+      </div>
+    </div>
 
     <!-- PROJECT 21 -->
     <div class="project-card fade-up" data-category="automation" data-tools="n8n" data-title="n8n nebenkostenassistent tenant service charge" data-text="service charge statements tenant split heating water waste pdfshift api gmail schedule trigger google sheets 4.5 hours to 15 seconds">
